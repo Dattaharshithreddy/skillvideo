@@ -1,7 +1,7 @@
 {
- "n": 13,
- "seed": 11,
- "branch": "mbh-cast2",
+ "n": 4,
+ "seed": 21,
+ "branch": "maurya-cast",
  "cast": [
   {
    "male": true,
@@ -17,194 +17,29 @@
    "tongue": "tongue01",
    "lashes": "eyelashes01",
    "targets": {
-    "head/head-diamond": 0.4,
-    "head/head-square": 0.12,
-    "chin/chin-triangle": 0.25,
-    "chin/chin-prominent-incr": 0.25,
-    "chin/chin-bones-incr": 0.3,
-    "nose/nose-greek-incr": 0.4,
-    "nose/nose-point-width-decr": 0.3,
-    "nose/nose-scale-vert-incr": 0.2,
-    "cheek/l-cheek-bones-incr": 0.45,
-    "cheek/r-cheek-bones-incr": 0.45,
-    "eyes/l-eye-scale-incr": 0.5,
-    "eyes/r-eye-scale-incr": 0.5,
-    "eyes/l-eye-corner2-up": 0.15,
-    "eyes/r-eye-corner2-up": 0.15,
-    "mouth/mouth-angles-up": 0.2,
-    "mouth/mouth-lowerlip-volume-incr": 0.15,
-    "eyebrows/eyebrows-trans-down": 0.25,
-    "eyebrows/eyebrows-angle-up": 0.2,
-    "neck/neck-scale-horiz-incr": 0.3
-   },
-   "age": 0.55,
-   "muscle": 0.85,
-   "weight": 0.55,
-   "height": 0.7,
-   "hair": [
-    "long01"
-   ],
-   "brows": "eyebrow001",
-   "name": "arjuna"
-  },
-  {
-   "male": true,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "toigo_light_skin_male_bronze",
-   "clothes": false,
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes01",
-   "targets": {
-    "head/head-oval": 0.5,
-    "head/head-round": 0.15,
-    "chin/chin-height-decr": 0.2,
-    "chin/chin-width-incr": 0.05,
-    "nose/nose-volume-decr": 0.3,
-    "nose/nose-point-width-decr": 0.25,
-    "eyes/l-eye-scale-incr": 0.65,
-    "eyes/r-eye-scale-incr": 0.65,
-    "cheek/l-cheek-volume-incr": 0.2,
-    "cheek/r-cheek-volume-incr": 0.2,
-    "mouth/mouth-angles-up": 0.25,
-    "mouth/mouth-upperlip-volume-incr": 0.2,
-    "eyebrows/eyebrows-trans-down": 0.1,
-    "eyebrows/eyebrows-angle-up": 0.1,
-    "neck/neck-scale-horiz-incr": 0.15
-   },
-   "age": 0.3,
-   "muscle": 0.65,
-   "weight": 0.5,
-   "height": 0.62,
-   "hair": [
-    "long01"
-   ],
-   "brows": "eyebrow003",
-   "name": "babhru"
-  },
-  {
-   "male": true,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "toigo_light_skin_male_bronze",
-   "clothes": false,
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes01",
-   "targets": {
-    "head/head-square": 0.6,
-    "head/head-rectangular": 0.2,
-    "chin/chin-width-incr": 0.5,
+    "head/head-oval": 0.45,
     "chin/chin-prominent-incr": 0.35,
-    "chin/chin-cleft-incr": 0.4,
-    "chin/chin-bones-incr": 0.4,
-    "nose/nose-scale-horiz-incr": 0.35,
-    "nose/nose-hump-incr": 0.3,
-    "nose/nose-scale-vert-incr": 0.15,
-    "cheek/l-cheek-bones-incr": 0.3,
-    "cheek/r-cheek-bones-incr": 0.3,
-    "eyes/l-eye-scale-incr": 0.35,
-    "eyes/r-eye-scale-incr": 0.35,
-    "eyebrows/eyebrows-trans-down": 0.45,
-    "forehead/forehead-scale-vert-incr": 0.2,
-    "neck/neck-scale-horiz-incr": 0.45,
-    "mouth/mouth-scale-horiz-incr": 0.2
-   },
-   "age": 0.5,
-   "muscle": 0.9,
-   "weight": 0.62,
-   "height": 0.72,
-   "hair": [
-    "long01"
-   ],
-   "brows": "eyebrow006",
-   "name": "karna"
-  },
-  {
-   "male": true,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "toigo_light_skin_male_bronze",
-   "clothes": false,
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes01",
-   "targets": {
-    "head/head-rectangular": 0.35,
-    "head/head-square": 0.1,
-    "chin/chin-width-incr": 0.15,
-    "nose/nose-scale-vert-incr": 0.35,
-    "nose/nose-point-width-decr": 0.2,
-    "eyes/l-eye-scale-incr": 0.45,
-    "eyes/r-eye-scale-incr": 0.45,
-    "eyebrows/eyebrows-angle-down": 0.25,
-    "mouth/mouth-angles-up": 0.15,
+    "chin/chin-triangle": 0.2,
+    "nose/nose-greek-incr": 0.25,
+    "nose/nose-point-width-decr": 0.35,
+    "cheek/l-cheek-bones-incr": 0.5,
+    "cheek/r-cheek-bones-incr": 0.5,
+    "eyes/l-eye-scale-incr": 0.55,
+    "eyes/r-eye-scale-incr": 0.55,
+    "eyebrows/eyebrows-angle-up": 0.35,
+    "eyebrows/eyebrows-trans-down": 0.2,
+    "mouth/mouth-lowerlip-volume-incr": 0.1,
     "neck/neck-scale-horiz-incr": 0.2
    },
-   "age": 0.58,
-   "muscle": 0.55,
-   "weight": 0.55,
-   "height": 0.62,
+   "age": 0.32,
+   "muscle": 0.7,
+   "weight": 0.48,
+   "height": 0.66,
    "hair": [
     "long01"
    ],
-   "brows": "eyebrow005",
-   "name": "yudhi"
-  },
-  {
-   "male": true,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "onlytheghosts_old_eurasian_male",
-   "clothes": false,
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes01",
-   "targets": {
-    "head/head-square": 0.35,
-    "chin/chin-width-incr": 0.35,
-    "chin/chin-prominent-incr": 0.25,
-    "chin/chin-bones-incr": 0.3,
-    "eyebrows/eyebrows-trans-down": 0.3,
-    "nose/nose-scale-horiz-incr": 0.25,
-    "nose/nose-flaring-incr": 0.2,
-    "nose/nose-hump-incr": 0.15,
-    "cheek/l-cheek-bones-incr": 0.3,
-    "cheek/r-cheek-bones-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.15,
-    "neck/neck-scale-horiz-incr": 0.3,
-    "eyes/l-eye-scale-incr": 0.4,
-    "eyes/r-eye-scale-incr": 0.4,
-    "nose/nose-scale-vert-incr": 0.2,
-    "nose/nose-point-width-decr": 0.2,
-    "eyebrows/eyebrows-angle-up": 0.2
-   },
-   "age": 0.98,
-   "muscle": 0.55,
-   "weight": 0.5,
-   "height": 0.72,
-   "hair": [
-    "long01"
-   ],
-   "brows": "eyebrow006",
-   "name": "bhishma"
+   "brows": "eyebrow001",
+   "name": "chandragupta"
   },
   {
    "male": true,
@@ -220,40 +55,35 @@
    "tongue": "tongue01",
    "lashes": "eyelashes01",
    "targets": {
-    "head/head-square": 0.35,
-    "chin/chin-width-incr": 0.35,
-    "chin/chin-prominent-incr": 0.25,
-    "chin/chin-bones-incr": 0.3,
-    "eyebrows/eyebrows-trans-down": 0.3,
-    "nose/nose-scale-horiz-incr": 0.25,
-    "nose/nose-flaring-incr": 0.2,
-    "nose/nose-hump-incr": 0.15,
-    "cheek/l-cheek-bones-incr": 0.3,
-    "cheek/r-cheek-bones-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.15,
-    "neck/neck-scale-horiz-incr": 0.3,
-    "eyes/l-eye-scale-incr": 0.4,
-    "eyes/r-eye-scale-incr": 0.4,
-    "nose/nose-scale-vert-incr": 0.2,
+    "head/head-rectangular": 0.4,
+    "head/head-age-incr": 0.4,
+    "nose/nose-hump-incr": 0.45,
+    "nose/nose-scale-vert-incr": 0.3,
     "nose/nose-point-width-decr": 0.2,
-    "eyebrows/eyebrows-angle-up": 0.2
+    "cheek/l-cheek-volume-decr": 0.5,
+    "cheek/r-cheek-volume-decr": 0.5,
+    "cheek/l-cheek-bones-incr": 0.55,
+    "cheek/r-cheek-bones-incr": 0.55,
+    "eyes/l-eye-scale-decr": 0.15,
+    "eyes/r-eye-scale-decr": 0.15,
+    "eyebrows/eyebrows-angle-up": 0.5,
+    "chin/chin-prominent-incr": 0.3,
+    "mouth/mouth-scale-horiz-decr": 0.2
    },
-   "age": 0.5,
-   "muscle": 0.6,
-   "weight": 0.5,
+   "age": 0.72,
+   "muscle": 0.35,
+   "weight": 0.35,
    "height": 0.55,
-   "hair": [
-    "long01"
-   ],
+   "hair": [],
    "brows": "eyebrow001",
-   "name": "shikhandi"
+   "name": "chanakya"
   },
   {
    "male": true,
    "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
+    "caucasian": 0.95,
+    "african": 0.0,
+    "asian": 0.05
    },
    "skin": "onlytheghosts_old_eurasian_male",
    "clothes": false,
@@ -262,280 +92,64 @@
    "tongue": "tongue01",
    "lashes": "eyelashes01",
    "targets": {
-    "head/head-square": 0.35,
-    "chin/chin-width-incr": 0.35,
-    "chin/chin-prominent-incr": 0.25,
-    "chin/chin-bones-incr": 0.3,
-    "eyebrows/eyebrows-trans-down": 0.3,
-    "nose/nose-scale-horiz-incr": 0.25,
-    "nose/nose-flaring-incr": 0.2,
-    "nose/nose-hump-incr": 0.15,
+    "head/head-square": 0.5,
+    "chin/chin-width-incr": 0.4,
+    "chin/chin-prominent-incr": 0.4,
+    "nose/nose-greek-incr": 0.7,
+    "nose/nose-scale-vert-incr": 0.25,
+    "eyes/l-eye-scale-decr": 0.1,
+    "eyes/r-eye-scale-decr": 0.1,
+    "eyebrows/eyebrows-trans-down": 0.35,
+    "eyebrows/eyebrows-angle-down": 0.3,
     "cheek/l-cheek-bones-incr": 0.3,
     "cheek/r-cheek-bones-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.15,
-    "neck/neck-scale-horiz-incr": 0.3,
-    "eyes/l-eye-scale-incr": 0.4,
-    "eyes/r-eye-scale-incr": 0.4,
-    "nose/nose-scale-vert-incr": 0.2,
-    "nose/nose-point-width-decr": 0.2,
-    "eyebrows/eyebrows-angle-up": 0.2
+    "neck/neck-scale-horiz-incr": 0.4
    },
-   "age": 0.85,
-   "muscle": 0.5,
+   "age": 0.6,
+   "muscle": 0.8,
    "weight": 0.6,
+   "height": 0.72,
+   "hair": [
+    "long01"
+   ],
+   "brows": "eyebrow001",
+   "name": "seleucus"
+  },
+  {
+   "male": true,
+   "race": {
+    "caucasian": 0.65,
+    "african": 0.2,
+    "asian": 0.15
+   },
+   "skin": "toigo_light_skin_male_bronze",
+   "clothes": false,
+   "face": true,
+   "teeth": "teeth_base",
+   "tongue": "tongue01",
+   "lashes": "eyelashes01",
+   "targets": {
+    "head/head-round": 0.5,
+    "chin/chin-width-incr": 0.3,
+    "cheek/l-cheek-volume-incr": 0.6,
+    "cheek/r-cheek-volume-incr": 0.6,
+    "nose/nose-scale-horiz-incr": 0.4,
+    "nose/nose-volume-incr": 0.3,
+    "eyes/l-eye-scale-decr": 0.2,
+    "eyes/r-eye-scale-decr": 0.2,
+    "eyebrows/eyebrows-angle-down": 0.4,
+    "mouth/mouth-lowerlip-volume-incr": 0.3,
+    "neck/neck-scale-horiz-incr": 0.6
+   },
+   "age": 0.62,
+   "muscle": 0.4,
+   "weight": 0.9,
    "height": 0.6,
    "hair": [
     "long01"
    ],
-   "brows": "eyebrow005",
-   "name": "kauravya"
-  },
-  {
-   "male": true,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "toigo_light_skin_male_bronze",
-   "clothes": false,
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes01",
-   "targets": {
-    "head/head-square": 0.35,
-    "chin/chin-width-incr": 0.35,
-    "chin/chin-prominent-incr": 0.25,
-    "chin/chin-bones-incr": 0.3,
-    "eyebrows/eyebrows-trans-down": 0.3,
-    "nose/nose-scale-horiz-incr": 0.25,
-    "nose/nose-flaring-incr": 0.2,
-    "nose/nose-hump-incr": 0.15,
-    "cheek/l-cheek-bones-incr": 0.3,
-    "cheek/r-cheek-bones-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.15,
-    "neck/neck-scale-horiz-incr": 0.3,
-    "eyes/l-eye-scale-incr": 0.4,
-    "eyes/r-eye-scale-incr": 0.4,
-    "nose/nose-scale-vert-incr": 0.2,
-    "nose/nose-point-width-decr": 0.2,
-    "eyebrows/eyebrows-angle-up": 0.2
-   },
-   "age": 0.5,
-   "muscle": 0.7,
-   "weight": 0.55,
-   "height": 0.55,
-   "hair": [
-    "short02"
-   ],
-   "brows": "eyebrow010",
-   "name": "soldier_a"
-  },
-  {
-   "male": true,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "toigo_light_skin_male_bronze",
-   "clothes": false,
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes01",
-   "targets": {
-    "head/head-square": 0.35,
-    "chin/chin-width-incr": 0.35,
-    "chin/chin-prominent-incr": 0.25,
-    "chin/chin-bones-incr": 0.3,
-    "eyebrows/eyebrows-trans-down": 0.3,
-    "nose/nose-scale-horiz-incr": 0.25,
-    "nose/nose-flaring-incr": 0.2,
-    "nose/nose-hump-incr": 0.15,
-    "cheek/l-cheek-bones-incr": 0.3,
-    "cheek/r-cheek-bones-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.15,
-    "neck/neck-scale-horiz-incr": 0.3,
-    "eyes/l-eye-scale-incr": 0.4,
-    "eyes/r-eye-scale-incr": 0.4,
-    "nose/nose-scale-vert-incr": 0.2,
-    "nose/nose-point-width-decr": 0.2,
-    "eyebrows/eyebrows-angle-up": 0.2
-   },
-   "age": 0.45,
-   "muscle": 0.65,
-   "weight": 0.6,
-   "height": 0.5,
-   "hair": [
-    "short02"
-   ],
    "brows": "eyebrow001",
-   "name": "soldier_b"
-  },
-  {
-   "male": false,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "cutoff3d_indian_female_skin",
-   "clothes": [
-    "female_casualsuit01"
-   ],
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes02",
-   "targets": {
-    "eyes/l-eye-scale-incr": 0.6,
-    "eyes/r-eye-scale-incr": 0.6,
-    "nose/nose-point-width-decr": 0.3,
-    "mouth/mouth-cupidsbow-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.2,
-    "head/head-invertedtriangular": 0.45,
-    "chin/chin-triangle": 0.4,
-    "chin/chin-width-decr": 0.25,
-    "eyes/l-eye-corner2-up": 0.45,
-    "eyes/r-eye-corner2-up": 0.45,
-    "cheek/l-cheek-bones-incr": 0.4,
-    "cheek/r-cheek-bones-incr": 0.4,
-    "nose/nose-scale-horiz-decr": 0.25,
-    "eyebrows/eyebrows-angle-up": 0.3,
-    "mouth/mouth-upperlip-volume-incr": 0.3
-   },
-   "age": 0.4,
-   "muscle": 0.4,
-   "weight": 0.45,
-   "height": 0.5,
-   "hair": [
-    "long01"
-   ],
-   "brows": "eyebrow004",
-   "name": "ulupi"
-  },
-  {
-   "male": false,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "cutoff3d_indian_female_skin",
-   "clothes": [
-    "female_casualsuit01"
-   ],
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes02",
-   "targets": {
-    "eyes/l-eye-scale-incr": 0.5,
-    "eyes/r-eye-scale-incr": 0.5,
-    "nose/nose-point-width-decr": 0.3,
-    "mouth/mouth-cupidsbow-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.4,
-    "head/head-round": 0.45,
-    "head/head-square": 0.15,
-    "chin/chin-width-incr": 0.3,
-    "chin/chin-height-decr": 0.15,
-    "cheek/l-cheek-volume-incr": 0.35,
-    "cheek/r-cheek-volume-incr": 0.35,
-    "nose/nose-scale-horiz-incr": 0.2,
-    "nose/nose-hump-incr": 0.15,
-    "mouth/mouth-scale-horiz-incr": 0.25,
-    "eyebrows/eyebrows-trans-down": 0.2
-   },
-   "age": 0.5,
-   "muscle": 0.45,
-   "weight": 0.56,
-   "height": 0.45,
-   "hair": [
-    "braid01"
-   ],
-   "brows": "eyebrow012",
-   "name": "chitrangada"
-  },
-  {
-   "male": false,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "cutoff3d_indian_female_skin",
-   "clothes": [
-    "female_casualsuit01"
-   ],
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes02",
-   "targets": {
-    "eyes/l-eye-scale-incr": 0.6,
-    "eyes/r-eye-scale-incr": 0.6,
-    "nose/nose-point-width-decr": 0.3,
-    "mouth/mouth-cupidsbow-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.2,
-    "head/head-oval": 0.5,
-    "chin/chin-height-decr": 0.1,
-    "nose/nose-scale-horiz-decr": 0.2,
-    "mouth/mouth-angles-up": 0.3,
-    "cheek/l-cheek-volume-incr": 0.15,
-    "cheek/r-cheek-volume-incr": 0.15
-   },
-   "age": 0.45,
-   "muscle": 0.35,
-   "weight": 0.4,
-   "height": 0.55,
-   "hair": [
-    "long01"
-   ],
-   "brows": "eyebrow007",
-   "name": "ganga"
-  },
-  {
-   "male": false,
-   "race": {
-    "caucasian": 0.65,
-    "african": 0.2,
-    "asian": 0.15
-   },
-   "skin": "cutoff3d_indian_female_skin",
-   "clothes": [
-    "female_casualsuit01"
-   ],
-   "face": true,
-   "teeth": "teeth_base",
-   "tongue": "tongue01",
-   "lashes": "eyelashes02",
-   "targets": {
-    "eyes/l-eye-scale-incr": 0.5,
-    "eyes/r-eye-scale-incr": 0.5,
-    "nose/nose-point-width-decr": 0.3,
-    "mouth/mouth-cupidsbow-incr": 0.3,
-    "mouth/mouth-lowerlip-volume-incr": 0.2,
-    "head/head-rectangular": 0.3,
-    "chin/chin-height-incr": 0.2,
-    "cheek/l-cheek-volume-decr": 0.3,
-    "cheek/r-cheek-volume-decr": 0.3,
-    "cheek/l-cheek-bones-incr": 0.3,
-    "cheek/r-cheek-bones-incr": 0.3,
-    "nose/nose-scale-vert-incr": 0.25,
-    "eyebrows/eyebrows-angle-down": 0.2,
-    "mouth/mouth-scale-horiz-decr": 0.15
-   },
-   "age": 0.62,
-   "muscle": 0.4,
-   "weight": 0.5,
-   "height": 0.48,
-   "hair": [
-    "braid01"
-   ],
-   "brows": "eyebrow009",
-   "name": "kunti"
+   "name": "nanda"
   }
  ],
  "asset_urls": [
