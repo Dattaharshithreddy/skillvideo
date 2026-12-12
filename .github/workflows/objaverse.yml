@@ -1,0 +1,18 @@
+name: Objaverse props (CC-BY/CC0)
+on:
+  push:
+    paths: [tools/objaverse/run.json]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q objaverse
+          python tools/objaverse/fetch.py tools/objaverse/run.json /tmp/props 2>&1 | grep -vE "it/s|%\|" | tail -80
+          ls -la /tmp/props; du -sh /tmp/props
+          BR=$(jq -r .branch tools/objaverse/run.json)
+          cd /tmp/props && git init -q && git config user.name bot && git config user.email actions@users.noreply.github.com && git add -A && git commit -qm props && git push -q -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:$BR

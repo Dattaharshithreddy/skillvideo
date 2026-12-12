@@ -1,0 +1,14 @@
+{"branch": "sabhist-props", "cats": {
+ "bus_(vehicle)": {"n": 5, "kw": ["bus", "india", "ksrtc", "coach"], "maxf": 250000},
+ "tractor_(farm_equipment)": {"n": 4, "kw": ["tractor", "mahindra"], "maxf": 250000},
+ "ambulance": {"n": 4, "kw": ["ambulance"], "maxf": 250000},
+ "jeep": {"n": 4, "kw": ["jeep", "mahindra", "thar"], "maxf": 250000},
+ "oil_lamp": {"n": 3, "kw": ["lamp", "diya", "brass"], "maxf": 120000},
+ "stretcher": {"n": 3, "kw": ["stretcher"], "maxf": 120000},
+ "flashlight": {"n": 2, "kw": ["torch"], "maxf": 60000},
+ "bulldozer": {"n": 2, "kw": ["bulldozer"], "maxf": 250000},
+ "dump_truck": {"n": 3, "kw": ["tipper", "dump", "truck"], "maxf": 250000},
+ "elephant": {"n": 3, "kw": ["elephant", "asian", "realistic"], "maxf": 250000},
+ "coconut": {"n": 2, "kw": ["coconut"], "maxf": 60000},
+ "backpack": {"n": 2, "kw": ["bag"], "maxf": 60000}
+}}
