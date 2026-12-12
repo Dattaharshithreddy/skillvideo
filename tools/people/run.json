@@ -1,7 +1,7 @@
 {
  "n": 1,
  "seed": 77,
- "branch": "sabhist-cast3",
+ "branch": "sabhist-cast5",
  "cast": [
   {
    "male": false,
@@ -19,13 +19,12 @@
    "teeth": "teeth_base",
    "tongue": "tongue01",
    "lashes": "eyelashes02",
-   "age": 0.82,
+   "age": 0.78,
    "muscle": 0.4,
    "weight": 0.62,
    "height": 0.48,
    "hair": [
-    "bun",
-    "braid01"
+    "ponytail01"
    ],
    "brows": "eyebrow009",
    "name": "malikappuram",
