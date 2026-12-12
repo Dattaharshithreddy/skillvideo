@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          sudo apt-get install -y -qq python3.12 >/dev/null 2>&1 || true
           pip install -q objaverse
           python tools/objaverse/fetch.py tools/objaverse/run.json /tmp/props 2>&1 | grep -vE "it/s|%\|" | tail -80
           ls -la /tmp/props; du -sh /tmp/props

@@ -1,4 +1,4 @@
-{"branch": "sabhist-props", "cats": {
+{"branch": "sabhist-props", "v": 2, "cats": {
  "bus_(vehicle)": {"n": 5, "kw": ["bus", "india", "ksrtc", "coach"], "maxf": 250000},
  "tractor_(farm_equipment)": {"n": 4, "kw": ["tractor", "mahindra"], "maxf": 250000},
  "ambulance": {"n": 4, "kw": ["ambulance"], "maxf": 250000},
