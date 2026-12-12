@@ -15,7 +15,9 @@ jobs:
           set -x
           sudo apt-get update -qq >/dev/null 2>&1 || true
           sudo apt-get install -y -qq libxi6 libxkbcommon0 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libegl1 >/dev/null 2>&1 || true
-          curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar xJ -C /tmp
+          F=blender-4.2.3-linux-x64.tar.xz
+          for m in https://download.blender.org/release https://ftp.nluug.nl/pub/graphics/blender/release https://mirror.clarkson.edu/blender/release https://mirrors.ocf.berkeley.edu/blender/release; do curl -sfL --retry 3 -A "Mozilla/5.0" "$m/Blender4.2/$F" -o /tmp/$F && xz -t /tmp/$F && break; echo "mirror fail $m"; done
+          tar xJf /tmp/$F -C /tmp
           B=/tmp/blender-4.2.3-linux-x64/blender
           git clone -q --depth 1 https://github.com/makehumancommunity/mpfb2 /tmp/mpfb2
           (cd /tmp/mpfb2/src/mpfb && zip -qr /tmp/mpfb.zip .)
