@@ -1,0 +1,312 @@
+[
+ {
+  "file": "bus_0.glb",
+  "cat": "bus_(vehicle)",
+  "uid": "fdf39ca893a64368af45f82a6b6d68a4",
+  "name": "destroyed Bus 01",
+  "faces": 41134,
+  "license": "CC-BY 4.0",
+  "author": "o0ozexo0o",
+  "url": "https://sketchfab.com/3d-models/fdf39ca893a64368af45f82a6b6d68a4"
+ },
+ {
+  "file": "bus_1.glb",
+  "cat": "bus_(vehicle)",
+  "uid": "14fe03d792914d51b6c6250b393c44fd",
+  "name": "Generic Town Bus",
+  "faces": 55542,
+  "license": "CC-BY 4.0",
+  "author": "own.guest",
+  "url": "https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd"
+ },
+ {
+  "file": "bus_2.glb",
+  "cat": "bus_(vehicle)",
+  "uid": "25255c777f9342bc94dacbeb027dd15d",
+  "name": "HCR2 Bus",
+  "faces": 21256,
+  "license": "CC-BY 4.0",
+  "author": "oakar258",
+  "url": "https://sketchfab.com/3d-models/25255c777f9342bc94dacbeb027dd15d"
+ },
+ {
+  "file": "bus_3.glb",
+  "cat": "bus_(vehicle)",
+  "uid": "c45145941d114c85a575681079c61aff",
+  "name": "\u041f\u0410\u0417-652",
+  "faces": 25358,
+  "license": "CC-BY 4.0",
+  "author": "oldkestas",
+  "url": "https://sketchfab.com/3d-models/c45145941d114c85a575681079c61aff"
+ },
+ {
+  "file": "bus_4.glb",
+  "cat": "bus_(vehicle)",
+  "uid": "c7cb694adeea44b2accb97946fb5d5e7",
+  "name": "Bus USSR - low",
+  "faces": 6258,
+  "license": "CC-BY 4.0",
+  "author": "Milionna",
+  "url": "https://sketchfab.com/3d-models/c7cb694adeea44b2accb97946fb5d5e7"
+ },
+ {
+  "file": "tractor_0.glb",
+  "cat": "tractor_(farm_equipment)",
+  "uid": "278fc1e0516c401eba358d3aa2e55635",
+  "name": "Tractor",
+  "faces": 24759,
+  "license": "CC-BY 4.0",
+  "author": "le0tard",
+  "url": "https://sketchfab.com/3d-models/278fc1e0516c401eba358d3aa2e55635"
+ },
+ {
+  "file": "tractor_1.glb",
+  "cat": "tractor_(farm_equipment)",
+  "uid": "f09ddded553c4909bc2294b7f340b230",
+  "name": "Tractor",
+  "faces": 31794,
+  "license": "CC-BY 4.0",
+  "author": "Ashkelon",
+  "url": "https://sketchfab.com/3d-models/f09ddded553c4909bc2294b7f340b230"
+ },
+ {
+  "file": "tractor_2.glb",
+  "cat": "tractor_(farm_equipment)",
+  "uid": "e9e844f2f9364044a181ce8f38a83dc3",
+  "name": "Tractor",
+  "faces": 69050,
+  "license": "CC-BY 4.0",
+  "author": "sheldon.bean",
+  "url": "https://sketchfab.com/3d-models/e9e844f2f9364044a181ce8f38a83dc3"
+ },
+ {
+  "file": "tractor_3.glb",
+  "cat": "tractor_(farm_equipment)",
+  "uid": "16d799890d6c499a8762677449b9e179",
+  "name": "Tractor Zetor",
+  "faces": 69232,
+  "license": "CC-BY 4.0",
+  "author": "Michael_P",
+  "url": "https://sketchfab.com/3d-models/16d799890d6c499a8762677449b9e179"
+ },
+ {
+  "file": "ambulance_0.glb",
+  "cat": "ambulance",
+  "uid": "2856dd3c61f940909dced9a5c0379484",
+  "name": "Old Ambulance van - Low Poly model",
+  "faces": 27621,
+  "license": "CC-BY 4.0",
+  "author": "Daniel Zhabotinsky",
+  "url": "https://sketchfab.com/3d-models/2856dd3c61f940909dced9a5c0379484"
+ },
+ {
+  "file": "ambulance_1.glb",
+  "cat": "ambulance",
+  "uid": "cdce7c9c2a17473cadd03ce4746b4f13",
+  "name": "4 Low Poly Toon City Cars",
+  "faces": 8342,
+  "license": "CC-BY 4.0",
+  "author": "Viktor Tselikov",
+  "url": "https://sketchfab.com/3d-models/cdce7c9c2a17473cadd03ce4746b4f13"
+ },
+ {
+  "file": "ambulance_2.glb",
+  "cat": "ambulance",
+  "uid": "f3daf79ea4e843c8a159e8ead7af6e74",
+  "name": "\u0413\u0410\u0417-3221 \u0421\u043a\u043e\u0440\u0430\u044f \u043f\u043e\u043c\u043e\u0449\u044c / GAZ-3221 Ambulance R.2",
+  "faces": 7556,
+  "license": "CC-BY 4.0",
+  "author": "Yo.Ri",
+  "url": "https://sketchfab.com/3d-models/f3daf79ea4e843c8a159e8ead7af6e74"
+ },
+ {
+  "file": "ambulance_3.glb",
+  "cat": "ambulance",
+  "uid": "1061168f9ec345db81cffb81c17f3649",
+  "name": "Ambulance",
+  "faces": 11660,
+  "license": "CC-BY 4.0",
+  "author": "RCC Design",
+  "url": "https://sketchfab.com/3d-models/1061168f9ec345db81cffb81c17f3649"
+ },
+ {
+  "file": "jeep_0.glb",
+  "cat": "jeep",
+  "uid": "5cd3ea8eb94c4f5597cc086b2df40e58",
+  "name": "HUMMER H2",
+  "faces": 66885,
+  "license": "CC-BY 4.0",
+  "author": "Peter_D",
+  "url": "https://sketchfab.com/3d-models/5cd3ea8eb94c4f5597cc086b2df40e58"
+ },
+ {
+  "file": "jeep_1.glb",
+  "cat": "jeep",
+  "uid": "d44ffc8c4e254e2bb87041c2540f8dc3",
+  "name": "Jurassic Park Jeep 18 Low Poly",
+  "faces": 116013,
+  "license": "CC-BY 4.0",
+  "author": "shaderbytes",
+  "url": "https://sketchfab.com/3d-models/d44ffc8c4e254e2bb87041c2540f8dc3"
+ },
+ {
+  "file": "jeep_2.glb",
+  "cat": "jeep",
+  "uid": "01de3d58f22c4f34b056c03cadb4e7d0",
+  "name": "Red Expedition (UAZ Hunter)",
+  "faces": 60059,
+  "license": "CC-BY 4.0",
+  "author": "tafooR",
+  "url": "https://sketchfab.com/3d-models/01de3d58f22c4f34b056c03cadb4e7d0"
+ },
+ {
+  "file": "jeep_3.glb",
+  "cat": "jeep",
+  "uid": "8dd9a0b3faa84aaa813431b44c716a6d",
+  "name": "Jeep",
+  "faces": 18417,
+  "license": "CC-BY 4.0",
+  "author": "DJMaesen",
+  "url": "https://sketchfab.com/3d-models/8dd9a0b3faa84aaa813431b44c716a6d"
+ },
+ {
+  "file": "oil_lamp_0.glb",
+  "cat": "oil_lamp",
+  "uid": "8311e7e4233a429ab7e70c451d9c0367",
+  "name": "Kerosene Lamp (Vintage, WW2)",
+  "faces": 13550,
+  "license": "CC-BY 4.0",
+  "author": "Warkarma",
+  "url": "https://sketchfab.com/3d-models/8311e7e4233a429ab7e70c451d9c0367"
+ },
+ {
+  "file": "oil_lamp_1.glb",
+  "cat": "oil_lamp",
+  "uid": "685ae71072744c459e74d9e7a17766a0",
+  "name": "Old Lantern",
+  "faces": 3628,
+  "license": "CC-BY 4.0",
+  "author": "TunZharif",
+  "url": "https://sketchfab.com/3d-models/685ae71072744c459e74d9e7a17766a0"
+ },
+ {
+  "file": "oil_lamp_2.glb",
+  "cat": "oil_lamp",
+  "uid": "6d5c188ddfe143db90961503933f17d9",
+  "name": "Old Candle Holder",
+  "faces": 9152,
+  "license": "CC-BY 4.0",
+  "author": "Scar56",
+  "url": "https://sketchfab.com/3d-models/6d5c188ddfe143db90961503933f17d9"
+ },
+ {
+  "file": "flashlight_0.glb",
+  "cat": "flashlight",
+  "uid": "9b6cf39001cf4cb9ad23ba6026adc338",
+  "name": "Animated Flashlight",
+  "faces": 5403,
+  "license": "CC-BY 4.0",
+  "author": "Yanez Designs",
+  "url": "https://sketchfab.com/3d-models/9b6cf39001cf4cb9ad23ba6026adc338"
+ },
+ {
+  "file": "flashlight_1.glb",
+  "cat": "flashlight",
+  "uid": "97efae7bf22842139ea0eb3c2a0bfefa",
+  "name": "Flashlight",
+  "faces": 4654,
+  "license": "CC-BY 4.0",
+  "author": "Rofnay",
+  "url": "https://sketchfab.com/3d-models/97efae7bf22842139ea0eb3c2a0bfefa"
+ },
+ {
+  "file": "bulldozer_0.glb",
+  "cat": "bulldozer",
+  "uid": "23e952d905ca4bc788517afd9086edd7",
+  "name": "Wasteland Robot",
+  "faces": 8027,
+  "license": "CC-BY 4.0",
+  "author": "LuddePudde",
+  "url": "https://sketchfab.com/3d-models/23e952d905ca4bc788517afd9086edd7"
+ },
+ {
+  "file": "bulldozer_1.glb",
+  "cat": "bulldozer",
+  "uid": "0bd89d55caf9413a8a9c28e401fe2ee0",
+  "name": "Apocalypic Monster Car",
+  "faces": 69917,
+  "license": "CC-BY 4.0",
+  "author": "Tactical_Gamer",
+  "url": "https://sketchfab.com/3d-models/0bd89d55caf9413a8a9c28e401fe2ee0"
+ },
+ {
+  "file": "elephant_0.glb",
+  "cat": "elephant",
+  "uid": "eb29cde83f4b45c7aee94e37f307eb65",
+  "name": "Elephant",
+  "faces": 46592,
+  "license": "CC-BY 4.0",
+  "author": "BlueMesh",
+  "url": "https://sketchfab.com/3d-models/eb29cde83f4b45c7aee94e37f307eb65"
+ },
+ {
+  "file": "elephant_1.glb",
+  "cat": "elephant",
+  "uid": "34426897925b459d827a8eaad0a9dfd6",
+  "name": "Metal elephant figurine",
+  "faces": 180782,
+  "license": "CC-BY 4.0",
+  "author": "matousekfoto",
+  "url": "https://sketchfab.com/3d-models/34426897925b459d827a8eaad0a9dfd6"
+ },
+ {
+  "file": "elephant_2.glb",
+  "cat": "elephant",
+  "uid": "aecdae3d17e74256a3536510d58b30d2",
+  "name": "Tiger Mandir",
+  "faces": 26084,
+  "license": "CC-BY 4.0",
+  "author": "Francesco Coldesina",
+  "url": "https://sketchfab.com/3d-models/aecdae3d17e74256a3536510d58b30d2"
+ },
+ {
+  "file": "coconut_0.glb",
+  "cat": "coconut",
+  "uid": "b080707a31e648bd84409b98dd79be4f",
+  "name": "Coconut bomb (no hair)",
+  "faces": 2544,
+  "license": "CC-BY 4.0",
+  "author": "Joppe_monnens",
+  "url": "https://sketchfab.com/3d-models/b080707a31e648bd84409b98dd79be4f"
+ },
+ {
+  "file": "coconut_1.glb",
+  "cat": "coconut",
+  "uid": "bf18d6bffb22406c85e2bf136ac227ca",
+  "name": "Grainer",
+  "faces": 2428,
+  "license": "CC-BY 4.0",
+  "author": "Thunder",
+  "url": "https://sketchfab.com/3d-models/bf18d6bffb22406c85e2bf136ac227ca"
+ },
+ {
+  "file": "backpack_0.glb",
+  "cat": "backpack",
+  "uid": "ba8cd12090ce40ca8a649cf6d8cf8096",
+  "name": "Rucksack",
+  "faces": 2344,
+  "license": "CC-BY 4.0",
+  "author": "sudreyskr",
+  "url": "https://sketchfab.com/3d-models/ba8cd12090ce40ca8a649cf6d8cf8096"
+ },
+ {
+  "file": "backpack_1.glb",
+  "cat": "backpack",
+  "uid": "1c4018d8e86e476f8afc631396460629",
+  "name": "Flask Photoscan",
+  "faces": 59986,
+  "license": "CC-BY 4.0",
+  "author": "Berk Gedik",
+  "url": "https://sketchfab.com/3d-models/1c4018d8e86e476f8afc631396460629"
+ }
+]
