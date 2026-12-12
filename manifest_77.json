@@ -1,0 +1,58 @@
+[
+ {
+  "file": "guruswami.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "kanniswami.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "swami_heavy.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "swami_thin.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "bearer.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "bearer2.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "childswami.glb",
+  "male": true,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ },
+ {
+  "file": "malikappuram.glb",
+  "male": false,
+  "clothes": [
+   "toigo_long_full_skirt.mhclo"
+  ]
+ }
+]
