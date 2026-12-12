@@ -1,0 +1,6 @@
+{"branch": "sabhist-garments", "queries": [
+ {"tag": "saree", "re": "\\b(saree|sari|saari|nivi|kanjeevaram|kanchipuram)\\b", "n": 16},
+ {"tag": "indianwoman", "re": "(indian|kerala|tamil|telugu|desi|south asian).{0,30}(woman|women|lady|girl|female|grandmother|mother)|(woman|lady|girl).{0,20}(indian|india)", "n": 14},
+ {"tag": "dhoti", "re": "\\b(dhoti|mundu|lungi|veshti|vesti|panche|dhothi)\\b", "n": 12},
+ {"tag": "indianman", "re": "(indian|kerala|tamil|desi|sadhu|monk|pilgrim|priest|hindu).{0,30}(man|men|male|old|elder|sadhu)", "n": 10}
+]}
