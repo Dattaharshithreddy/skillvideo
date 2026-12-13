@@ -12,10 +12,16 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           python3 - <<'PY'
-          import json, os, urllib.request, urllib.parse, time
-          UA = {'User-Agent': 'skillvideo-commons-fetch/1.0 (github actions; credits kept)'}
+          import json, os, urllib.request, urllib.error, urllib.parse, time
+          UA = {'User-Agent': 'skillvideo-commons-fetch/1.1 (https://github.com/Dattaharshithreddy/skillvideo; personal educational video, credits kept)'}
           def get(u):
-              return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
+              for k in range(8):
+                  try:
+                      time.sleep(1.0)
+                      return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
+                  except urllib.error.HTTPError as e:
+                      if e.code not in (429, 503) or k == 7: raise
+                      w = int(e.headers.get('Retry-After') or 0) or 10 * (k + 1); print('rate limited, waiting', w, flush=True); time.sleep(w)
           API = 'https://commons.wikimedia.org/w/api.php?'
           c = json.load(open('tools/forge/commons_q.json')); os.makedirs('/tmp/c', exist_ok=True)
           titles = ['File:' + f for f in c['files']]
