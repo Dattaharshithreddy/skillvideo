@@ -1,0 +1,43 @@
+name: Commons fetch (CC images + licence data -> branch commons-assets)
+on:
+  push:
+    branches: [reels/follow-the-sugar]
+    paths: [tools/forge/commons_q.json]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, time
+          UA = {'User-Agent': 'skillvideo-commons-fetch/1.0 (github actions; credits kept)'}
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
+          API = 'https://commons.wikimedia.org/w/api.php?'
+          c = json.load(open('tools/forge/commons_q.json')); os.makedirs('/tmp/c', exist_ok=True)
+          titles = ['File:' + f for f in c['files']]
+          for q in c['queries']:
+              r = json.loads(get(API + urllib.parse.urlencode({'action': 'query', 'list': 'search', 'srsearch': q + ' filetype:bitmap', 'srnamespace': 6, 'srlimit': 6, 'format': 'json'})))
+              titles += [x['title'] for x in r['query']['search']]
+          titles = list(dict.fromkeys(titles)); meta = {}
+          for i in range(0, len(titles), 40):
+              r = json.loads(get(API + urllib.parse.urlencode({'action': 'query', 'titles': '|'.join(titles[i:i+40]), 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime', 'iiurlwidth': 1600, 'format': 'json'})))
+              for p in r['query']['pages'].values():
+                  if 'imageinfo' not in p: continue
+                  ii = p['imageinfo'][0]; em = ii.get('extmetadata', {})
+                  if not ii.get('mime', '').startswith('image/'): continue
+                  lic = em.get('LicenseShortName', {}).get('value', '')
+                  meta[p['title']] = {'thumb': ii.get('thumburl') or ii['url'], 'page': ii.get('descriptionurl'), 'license': lic,
+                      'artist': em.get('Artist', {}).get('value', ''), 'desc': em.get('ImageDescription', {}).get('value', '')[:300], 'w': ii.get('width'), 'h': ii.get('height')}
+          k = 0
+          for t, m in meta.items():
+              try:
+                  fn = f'{k:03d}.jpg'; open('/tmp/c/' + fn, 'wb').write(get(m['thumb'])); m['file'] = fn; k += 1; time.sleep(0.3)
+              except Exception as e: print('FAIL', t, e)
+          json.dump(meta, open('/tmp/c/meta.json', 'w'), indent=1, ensure_ascii=False); print(k, 'images')
+          PY
+          cd /tmp/c && git init -q && git checkout -q -b commons-assets && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "commons images" && \
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" commons-assets
