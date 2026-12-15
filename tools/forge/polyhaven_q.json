@@ -1,0 +1,4 @@
+{"v": 1, "res": "1k", "max_per_kw": 3,
+ "models_kw": ["key", "lock", "padlock", "chest", "lantern", "candle", "envelope", "book", "letter", "box", "torch", "brass", "coin"],
+ "tex_kw": ["rusty_metal", "wood_plank", "old_wood", "fabric", "velvet", "paper", "stone_wall", "plaster", "brass", "leather"],
+ "hdri": ["small_empty_room_1", "abandoned_hall_01", "dim_room"]}
