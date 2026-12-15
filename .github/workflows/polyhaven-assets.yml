@@ -1,0 +1,57 @@
+name: Poly Haven assets (CC0 models/textures/HDRIs -> branch polyhaven-assets)
+on:
+  push:
+    branches: [reels/follow-the-sugar]
+    paths: [tools/forge/polyhaven_q.json]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, time
+          UA = {'User-Agent': 'skillvideo-polyhaven-fetch/1.0 (personal educational video)'}
+          def get(u):
+              for k in range(5):
+                  try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+                  except Exception as e:
+                      if k == 4: raise
+                      time.sleep(5 * (k + 1))
+          q = json.load(open('tools/forge/polyhaven_q.json')); R = q['res']; N = q['max_per_kw']
+          out = '/tmp/ph'; os.makedirs(out, exist_ok=True); index = {}
+          def save(path, url):
+              p = os.path.join(out, path); os.makedirs(os.path.dirname(p), exist_ok=True)
+              open(p, 'wb').write(get(url)); time.sleep(0.2)
+          def pick(t, kws):
+              a = json.loads(get('https://api.polyhaven.com/assets?t=' + t)); ids = []
+              for kw in kws:
+                  m = [i for i in a if kw in i or any(kw in x for x in a[i].get('tags', []))][:N]
+                  ids += m
+              ids = list(dict.fromkeys(ids)); return a, ids
+          a, ids = pick('models', q['models_kw'])
+          for i in ids:
+              try:
+                  f = json.loads(get('https://api.polyhaven.com/files/' + i))
+                  g = f['gltf'][R]['gltf']; save(f'models/{i}/{i}.gltf', g['url'])
+                  for rel, inc in g.get('include', {}).items(): save(f'models/{i}/{rel}', inc['url'])
+                  index[i] = {'type': 'model', 'name': a[i]['name'], 'tags': a[i].get('tags', [])}
+              except Exception as e: print('FAIL', i, e)
+          a, ids = pick('textures', q['tex_kw'])
+          for i in ids:
+              try:
+                  f = json.loads(get('https://api.polyhaven.com/files/' + i))
+                  for m in ('Diffuse', 'Rough', 'nor_gl', 'AO', 'Displacement', 'arm'):
+                      if m in f and R in f[m] and 'jpg' in f[m][R]: save(f'textures/{i}/{m}.jpg', f[m][R]['jpg']['url'])
+                  index[i] = {'type': 'texture', 'name': a[i]['name'], 'tags': a[i].get('tags', [])}
+              except Exception as e: print('FAIL', i, e)
+          for i in q['hdri']:
+              try:
+                  f = json.loads(get('https://api.polyhaven.com/files/' + i)); save(f'hdri/{i}.hdr', f['hdri'][R]['hdr']['url']); index[i] = {'type': 'hdri'}
+              except Exception as e: print('FAIL hdri', i, e)
+          json.dump(index, open(out + '/index.json', 'w'), indent=1); print(len(index), 'assets')
+          PY
+          du -sh /tmp/ph; cd /tmp/ph && git init -q && git checkout -q -b polyhaven-assets && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "polyhaven CC0 assets" && \
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" polyhaven-assets
