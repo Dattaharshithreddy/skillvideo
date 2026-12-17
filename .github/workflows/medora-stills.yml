@@ -1,0 +1,30 @@
+name: Medora BP stills
+on:
+  push:
+    branches: [reels/medora-bp]
+    paths: [reels/medora-bp/stills.json]
+permissions:
+  contents: write
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and render test frames
+        run: |
+          set +e
+          exec > >(tee /tmp/log.txt) 2>&1
+          bash reels/medora-bp/setup.sh
+          mkdir -p /tmp/st
+          cd reels/medora-bp
+          RAJU_BLEND=/tmp/out/raju.blend ZA_FBX=/tmp/za/Resources/Models/FBX/ FPS=24 /tmp/blender/blender -b --python build_bp.py -- /tmp/st/bp.blend > /tmp/build.log 2>&1
+          grep -E "XRAY|built|Error|rror|Traceback" /tmp/build.log | head -20; tail -5 /tmp/build.log
+          cp shots.json /tmp/st/ 2>/dev/null
+          RES=$(python3 -c "import json;print(json.load(open('stills.json')).get('res',50))")
+          SAMP=$(python3 -c "import json;print(json.load(open('stills.json')).get('samples',24))")
+          for f in $(python3 -c "import json;print(' '.join(map(str,json.load(open('stills.json'))['frames'])))"); do
+            t=$(date +%s); /tmp/blender/blender -b /tmp/st/bp.blend --python-expr "import bpy;s=bpy.context.scene;s.cycles.samples=$SAMP;s.render.resolution_percentage=$RES;s.cycles.device='CPU'" -o "/tmp/st/f_####" -F JPEG -f $f -- --cycles-device CPU > /tmp/r.log 2>&1; echo "frame $f $(( $(date +%s) - t ))s"; grep -E "Error|rror" /tmp/r.log | head -2
+          done
+          rm -f /tmp/st/bp.blend; cp /tmp/log.txt /tmp/build.log /tmp/st/
+          cd /tmp/st && git init -q && git checkout -q -b medora-stills && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm stills && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" medora-stills
