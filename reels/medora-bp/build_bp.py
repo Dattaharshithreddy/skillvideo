@@ -207,11 +207,11 @@ fruits = [fb, sphere('apple', (TX - 0.35, TY + 0.02, 0.86), 0.04, M['apple']), s
 sal = sphere('salad', (TX - 0.05, TY - 0.15, 0.79), 0.07, M['leaf'], scale=(1, 1, 0.35))
 fruits.append(sal)
 # BP monitor (lines 9-13)
-mon = box('bp_monitor', (TX + 0.36, TY + 0.05, 0.84), (0.13, 0.06, 0.16), M['monitor'], bevel=0.015, seg=4)
-mon.rotation_euler = (math.radians(-10), 0, math.radians(-12))
-scr = box('bp_screen', (TX + 0.36, TY + 0.018, 0.865), (0.1, 0.003, 0.08), M['screen'], bevel=0.003); parent(scr, mon)
+mon = box('bp_monitor', (TX + 0.46, TY + 0.05, 0.84), (0.13, 0.06, 0.16), M['monitor'], bevel=0.015, seg=4)
+mon.rotation_euler = (0, 0, 0)
+scr = box('bp_screen', (TX + 0.46, TY + 0.018, 0.865), (0.1, 0.003, 0.08), M['screen'], bevel=0.003); parent(scr, mon)
 def lcd(name, s_, z, m):
-    o = text(name, s_, (TX + 0.36, TY + 0.0165, z), 0.03, m, extrude=0.0004); parent(o, mon); return o
+    o = text(name, s_, (TX + 0.46, TY + 0.0165, z), 0.03, m, extrude=0.0004); parent(o, mon); return o
 r1 = [lcd('sys_hi', '140', 0.882, M['lcdr']), lcd('dia_hi', '90', 0.848, M['lcdr'])]
 g1 = [lcd('sys_ok', '120', 0.882, M['lcdg']), lcd('dia_ok', '80', 0.848, M['lcdg'])]
 pills = []
@@ -382,8 +382,8 @@ for fc in fcurves(heart):
 # artery walls: glow red under pressure (lines 3 and 5), harden on line 19, healthy again in the conclusion
 for f, col, rough, e in ((1, (0.55, 0.02, 0.015), 0.3, 0.12), (S(3)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (frac(3, 0.5), (0.8, 0.03, 0.02), 0.3, 0.9),
                          (S(4)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (S(5)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (frac(5, 0.6), (0.8, 0.03, 0.02), 0.3, 0.9),
-                         (S(6)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (S(19)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (S(19)[1], (0.7, 0.45, 0.12), 0.6, 0.12),
-                         (S(39)[0] - 1, (0.7, 0.45, 0.12), 0.6, 0.12), (S(39)[0], (0.55, 0.02, 0.015), 0.3, 0.12)):
+                         (S(6)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (S(19)[0], (0.55, 0.02, 0.015), 0.3, 0.12), (S(19)[1], (0.42, 0.12, 0.05), 0.65, 0.12),
+                         (S(39)[0] - 1, (0.42, 0.12, 0.05), 0.65, 0.12), (S(39)[0], (0.55, 0.02, 0.015), 0.3, 0.12)):
     WALL.inputs['Base Color'].default_value = (*col, 1); WALL.inputs['Base Color'].keyframe_insert('default_value', frame=f)
     WALL.inputs['Emission Color'].default_value = (*col, 1); WALL.inputs['Emission Color'].keyframe_insert('default_value', frame=f)
     WALL.inputs['Roughness'].default_value = rough; WALL.inputs['Roughness'].keyframe_insert('default_value', frame=f)
@@ -516,8 +516,8 @@ P = lambda *a: Vector(a)
 V3 = Vector
 KEYS = []
 def K(f, c_, t_, fs, ln, cut=False): KEYS.append((int(f), c_, t_, fs, ln, cut))
-MON_C, MON_T = P(TX + 0.45, -0.75, 1.1), P(TX + 0.36, TY + 0.05, 0.86)
-MON_C2 = P(TX + 0.44, -0.62, 1.05)
+MON_C, MON_T = P(TX + 0.55, -0.75, 1.1), P(TX + 0.46, TY + 0.05, 0.86)
+MON_C2 = P(TX + 0.54, -0.62, 1.05)
 TAB_C, TAB_T = P(TX + 0.05, -0.85, 1.5), P(TX + 0.05, TY, 0.8)
 WIDE_C, WIDE_T = P(1.6, -2.9, 1.7), P(-0.1, 0.12, 1.0)
 MED_C, MED_T = RL + V3((0.5, -1.5, 1.45)), RL + V3((0, 0, 1.3))
@@ -552,7 +552,7 @@ K(S(12)[0], P(0.9, -2.2, 1.55), RL + V3((0, 0, 1.2)), 3.5, 35, True); K(S(12)[1]
 K(S(13)[1], P(1.4, -2.8, 1.7), P(-0.1, 0.1, 1.0), 4.0, 30)
 # --- Signs and symptoms
 K(S(14)[0], MED_C, MED_T, 3.0, 45, True); K(S(15)[1], RL + V3((0.4, -1.25, 1.5)), RL + V3((0, 0, 1.4)), 3.0, 45)
-K(S(16)[1], RL + V3((0.25, -0.9, 1.58)), RL + V3((0, 0, 1.52)), 2.8, 55)
+K(S(16)[1], RL + V3((0.38, -1.15, 1.5)), RL + V3((0, 0, 1.42)), 2.8, 45)
 K(S(17)[0], MON_C, MON_T, 2.4, 42, True); K(S(18)[1], MON_C2, MON_T, 2.4, 44)
 # --- Complications (inside)
 K(S(19)[0], AO_A + V3((0.12, -0.35, 0.05)), AOM, 6.3, 40, True); K(S(19)[1], AO_A + V3((0.08, -0.28, 0.08)), AOM, 6.3, 42)
@@ -564,7 +564,7 @@ K(frac(23, 0.25), EC + V3((0.15, -0.45, -0.05)), EC + V3((0, 0, -0.1)), 4.5, 38)
 pull_out(frac(23, 0.75), S(23)[1], None)
 # --- Prevention
 K(S(24)[1], P(1.3, -2.8, 1.7), P(-0.1, 0.15, 1.0), 4.5, 30)
-K(S(25)[0], TAB_C, TAB_T, 3.2, 35, True); K(S(26)[1], P(TX + 0.1, -0.62, 1.35), P(TX + 0.08, TY, 0.8), 3.2, 35)
+K(S(25)[0], TAB_C, TAB_T, 3.2, 35, True); K(S(26)[1], P(TX - 0.1, -0.7, 1.35), P(TX - 0.18, TY, 0.82), 3.2, 35)
 K(S(27)[1], P(TX - 0.15, -0.6, 1.3), P(TX - 0.1, TY, 0.8), 3.2, 36)
 K(S(28)[0], P(-0.6, -3.2, 1.5), P(-0.8, 0.1, 1.0), 4.0, 30, True)
 K((S(28)[0] + S(29)[1]) // 2, P(-2.4, -3.2, 1.5), P(-2.5, 0.1, 1.0), 4.0, 30); K(S(29)[1], P(-0.8, -3.0, 1.5), P(-0.6, 0.1, 1.0), 4.0, 30)

@@ -1,0 +1,38 @@
+name: Medora BP render
+on:
+  push:
+    branches: [reels/medora-bp]
+    paths: [reels/medora-bp/render.json]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render part
+        run: |
+          set +e
+          exec > >(tee /tmp/log.txt) 2>&1
+          bash reels/medora-bp/setup.sh
+          cd reels/medora-bp
+          RAJU_BLEND=/tmp/out/raju.blend ZA_FBX=/tmp/za/Resources/Models/FBX/ FPS=24 /tmp/blender/blender -b --python build_bp.py -- /tmp/bp.blend > /tmp/build.log 2>&1
+          grep -E "built|Traceback" /tmp/build.log | cut -c1-100
+          read A B RES SAMP <<< $(python3 -c "
+          import json; c=json.load(open('render.json')); s=json.load(open('shots.json')); n=s['end']; k=${{ matrix.part }}; P=20
+          a=1+n*k//P; b=n*(k+1)//P; print(a, b, c.get('res',60), c.get('samples',16))")
+          echo "part ${{ matrix.part }} frames $A-$B res $RES samples $SAMP"
+          mkdir -p /tmp/seq
+          t=$(date +%s)
+          /tmp/blender/blender -b /tmp/bp.blend --python-expr "import bpy;s=bpy.context.scene;s.cycles.samples=$SAMP;s.render.resolution_percentage=$RES;s.cycles.device='CPU';s.render.use_persistent_data=True" -o "/tmp/seq/f_#####" -F JPEG -s $A -e $B -a > /tmp/r.log 2>&1
+          echo "rendered $(ls /tmp/seq | wc -l) frames in $(( $(date +%s) - t ))s"; grep -E "Error|rror" /tmp/r.log | head -3
+          mkdir -p /tmp/pub
+          ffmpeg -v error -y -framerate 24 -start_number $A -i /tmp/seq/f_%05d.jpg -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p /tmp/pub/part.mp4
+          echo "$A $B" > /tmp/pub/range.txt; cp /tmp/log.txt /tmp/pub/log.txt
+          cd /tmp/pub && git init -q && git checkout -q -b medora-r${{ matrix.part }} && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "part ${{ matrix.part }}" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" medora-r${{ matrix.part }}
