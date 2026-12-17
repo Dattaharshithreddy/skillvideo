@@ -49,7 +49,7 @@ jobs:
               except Exception as e: print('FAIL', i, e)
           for i in q['hdri']:
               try:
-                  f = json.loads(get('https://api.polyhaven.com/files/' + i)); save(f'hdri/{i}.hdr', f['hdri'][R]['hdr']['url']); index[i] = {'type': 'hdri'}
+                  f = json.loads(get('https://api.polyhaven.com/files/' + i)); save(f'hdri/{i}.hdr', f['hdri'][q.get('hdri_res', R)]['hdr']['url']); index[i] = {'type': 'hdri'}
               except Exception as e: print('FAIL hdri', i, e)
           json.dump(index, open(out + '/index.json', 'w'), indent=1); print(len(index), 'assets')
           PY
