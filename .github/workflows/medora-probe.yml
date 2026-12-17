@@ -1,0 +1,28 @@
+name: Medora render probe
+on:
+  push:
+    branches: [reels/medora-bp]
+    paths: [reels/medora-bp/probe.json]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender + anatomy
+        run: |
+          set +e
+          exec > >(tee /tmp/log.txt) 2>&1
+          sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq xvfb libxi6 libxkbcommon0 libegl1 libgl1 libsm6 libxrender1 libxxf86vm1 mesa-utils >/dev/null
+          nproc; free -g | head -2
+          curl -sSL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar xJ -C /tmp && mv /tmp/blender-4.2.5-linux-x64 /tmp/blender
+          GIT_LFS_SKIP_SMUDGE=1 git clone -q --depth 1 https://github.com/LluisV/z-anatomy /tmp/za
+          cd /tmp/za && git lfs ls-files | head -5; ls; find . -iname "*.fbx" | head -5; find . -iname "*.fbx" | wc -l; du -sh .
+          git lfs pull -I "Resources/Models/FBX/*" 2>&1 | tail -2; du -sh /tmp/za
+          cd $GITHUB_WORKSPACE
+          mkdir -p /tmp/probe
+          ZA_FBX=/tmp/za/Resources/Models/FBX/ xvfb-run -s "-screen 0 1920x1080x24" /tmp/blender/blender -b --python reels/medora-bp/probe.py 2>&1 | grep -E "^F |FBX|heart|RENDER|Error|rror" | head -120
+          cp /tmp/log.txt /tmp/probe/log.txt
+          cd /tmp/probe && git init -q && git checkout -q -b medora-probe && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm probe && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" medora-probe
