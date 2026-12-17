@@ -58,7 +58,7 @@ for o in bpy.data.objects:
                         n.inputs['Base Color'].default_value = (0.55, 0.55, 0.55, 1)
                     if n.type == 'TEX_IMAGE' and n.image: n.image.colorspace_settings.name = 'sRGB'
 print('OBJS', [(o.name, o.type) for o in bpy.data.objects])
-bpy.ops.wm.save_as_mainfile(filepath='/opt/reel/raju.blend')
+bpy.ops.wm.save_as_mainfile(filepath=os.environ.get('RAJU_OUT', '/opt/reel/raju.blend'))
 # quick look render
 sc = bpy.context.scene
 cd = bpy.data.cameras.new('c'); cam = bpy.data.objects.new('c', cd); sc.collection.objects.link(cam); sc.camera = cam
@@ -71,11 +71,12 @@ for loc, e, col in (((1.5, -2.5, 2.4), 400, (1, .92, .85)), ((-2, 1.5, 2), 250, 
     l.rotation_euler = (Vector((0, 0, 1.2)) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler()
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs['Color'].default_value = (0.05, 0.05, 0.06, 1)
 sc.render.engine = 'CYCLES'; sc.cycles.samples = 64; sc.cycles.use_denoising = True
-pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = 'OPTIX'; pr.get_devices()
-for d in pr.devices: d.use = d.type == 'OPTIX'
-sc.cycles.device = 'GPU'
+if not os.environ.get('CPU'):
+    pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = 'OPTIX'; pr.get_devices()
+    for d in pr.devices: d.use = d.type == 'OPTIX'
+    sc.cycles.device = 'GPU'
 sc.render.resolution_x, sc.render.resolution_y = 540, 960; sc.view_settings.view_transform = 'AgX'
 sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 80
-shot((0.6, -3.2, 1.2), (0, 0, 0.95), 40, '/opt/reel/raju_full.jpg')
-shot((0.25, -0.9, 1.6), (0, 0, 1.55), 60, '/opt/reel/raju_face.jpg')
+shot((0.6, -3.2, 1.2), (0, 0, 0.95), 40, os.environ.get('SHOTS', '/opt/reel') + '/raju_full.jpg')
+shot((0.25, -0.9, 1.6), (0, 0, 1.55), 60, os.environ.get('SHOTS', '/opt/reel') + '/raju_face.jpg')
 print('DONE')
