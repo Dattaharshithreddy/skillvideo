@@ -1,0 +1,697 @@
+{
+ "brass_diya_lantern": {
+  "type": "model",
+  "name": "Brass Diya Lantern",
+  "tags": [
+   "lighting",
+   "brass",
+   "metal",
+   "lamp",
+   "candle",
+   "light",
+   "cultural",
+   "hanging"
+  ]
+ },
+ "old_wood_floor": {
+  "type": "texture",
+  "name": "Old Wood Floor",
+  "tags": [
+   "wood",
+   "wooden",
+   "deck",
+   "planks",
+   "old",
+   "uneven",
+   "weathered",
+   "worn",
+   "brown",
+   "floor"
+  ]
+ },
+ "rusty_metal_02": {
+  "type": "texture",
+  "name": "Rusty Metal 02",
+  "tags": [
+   "rust",
+   "old",
+   "weathered",
+   "painted"
+  ]
+ },
+ "velour_velvet": {
+  "type": "texture",
+  "name": "Velour Velvet",
+  "tags": [
+   "red",
+   "luxury",
+   "royal",
+   "patchey",
+   "velvet",
+   "velveteen",
+   "microsuede",
+   "napped",
+   "upholstery",
+   "fashion",
+   "soft",
+   "plush"
+  ]
+ },
+ "japanese_stone_wall": {
+  "type": "texture",
+  "name": "Japanese Stone Wall",
+  "tags": [
+   "uneven",
+   "stones",
+   "wall",
+   "rocks",
+   "stone",
+   "rock"
+  ]
+ },
+ "ribbed_corduroy": {
+  "type": "texture",
+  "name": "Ribbed Corduroy",
+  "tags": [
+   "green",
+   "striped",
+   "fabric",
+   "textile ",
+   "corduroy",
+   "woven",
+   "corded velveteen",
+   "wales"
+  ]
+ },
+ "brown_leather": {
+  "type": "texture",
+  "name": "Brown Leather",
+  "tags": [
+   "leather",
+   "brown",
+   "chair",
+   "seat",
+   "upholstery",
+   "vintage",
+   "matte",
+   "wrinkled",
+   "textile ",
+   "creased"
+  ]
+ },
+ "old_wooden_floor_02": {
+  "type": "texture",
+  "name": "Old Wooden Floor 02",
+  "tags": [
+   "wood",
+   "hardwood",
+   "hardwood floors",
+   "wooden flooring ",
+   "wooden planks",
+   "wooden floor",
+   "grain",
+   "aged wood",
+   "scratches",
+   "interior",
+   "varnished surface"
+  ]
+ },
+ "large_sandstone_blocks": {
+  "type": "texture",
+  "name": "Large Sandstone Blocks",
+  "tags": [
+   "grey",
+   "discolored",
+   "blocks",
+   "sandstone",
+   "wall",
+   "trimsheet",
+   "urban",
+   "stained"
+  ]
+ },
+ "large_sandstone_blocks_01": {
+  "type": "texture",
+  "name": "Large Sandstone Blocks 01",
+  "tags": [
+   "wall",
+   "stones",
+   "rough",
+   "uneven",
+   "old",
+   "large"
+  ]
+ },
+ "red_sandstone_pavement": {
+  "type": "texture",
+  "name": "Red Sandstone Pavement",
+  "tags": [
+   "weathered",
+   "plaster",
+   "rock",
+   "sandstone",
+   "concrete",
+   "pavement",
+   "floor",
+   "dirty",
+   "discolored",
+   "brown",
+   "red",
+   "rocks",
+   "pathway",
+   "grey"
+  ]
+ },
+ "red_sandstone_tiles": {
+  "type": "texture",
+  "name": "Red Sandstone Tiles",
+  "tags": [
+   "rough",
+   "paving",
+   "sandstone",
+   "coarse",
+   "exterior",
+   "rough  ",
+   "gritty",
+   "stone tiles",
+   "chipped",
+   "stone blocks"
+  ]
+ },
+ "clay_roof_tiles": {
+  "type": "texture",
+  "name": "Clay Roof Tiles",
+  "tags": [
+   "weathered",
+   "rough",
+   "worn",
+   "uneven",
+   "discolored",
+   "clay",
+   "roof",
+   "roofing",
+   "tile roofing",
+   "exterior"
+  ]
+ },
+ "clay_roof_tiles_02": {
+  "type": "texture",
+  "name": "Clay Roof Tiles 02",
+  "tags": [
+   "weathered",
+   "old",
+   "interlocking",
+   "roof",
+   "roofing",
+   "tile roofing",
+   "clay",
+   "clay tiles",
+   "traditional",
+   "traditional roofing ",
+   "overlapping tiles"
+  ]
+ },
+ "white_plaster_02": {
+  "type": "texture",
+  "name": "White Plaster 02",
+  "tags": [
+   "smooth",
+   "flat",
+   "even"
+  ]
+ },
+ "white_plaster_rough_01": {
+  "type": "texture",
+  "name": "White Plaster Rough 01",
+  "tags": [
+   "moss",
+   "smooth",
+   "flat",
+   "even",
+   "patches"
+  ]
+ },
+ "painted_plaster_wall": {
+  "type": "texture",
+  "name": "Painted Plaster Wall",
+  "tags": [
+   "rough",
+   "weathered",
+   "worn",
+   "wall",
+   "discolored",
+   "plaster",
+   "plastered",
+   "damaged",
+   "old",
+   "stained",
+   "dirty",
+   "exterior",
+   "timeworn"
+  ]
+ },
+ "floor_tiles_02": {
+  "type": "texture",
+  "name": "Floor Tiles 02",
+  "tags": [
+   "marble",
+   "floor",
+   "square tiles",
+   "smooth surface",
+   "stone",
+   "wall",
+   "dirty",
+   "uneven",
+   "marble blocks"
+  ]
+ },
+ "floor_tiles_04": {
+  "type": "texture",
+  "name": "Floor Tiles 04",
+  "tags": [
+   "tiles",
+   "floor",
+   "stone blocks",
+   "uneven",
+   "smooth finish",
+   "square",
+   "marble",
+   "masonry",
+   "cracked",
+   "grout lines"
+  ]
+ },
+ "granite_tile": {
+  "type": "texture",
+  "name": "Granite Tile",
+  "tags": [
+   "granite",
+   "tiles",
+   "tiled",
+   "stone tile",
+   "granite tile",
+   "flooring",
+   "interior",
+   "home decor",
+   "square tiles",
+   "grid",
+   "decorative tiles"
+  ]
+ },
+ "granite_tile_02": {
+  "type": "texture",
+  "name": "Granite Tile 02",
+  "tags": [
+   "home decor",
+   "tiled",
+   "decorative tiles",
+   "grid",
+   "interior",
+   "square tiles",
+   "stone tile",
+   "flooring",
+   "decor",
+   "multicoloured",
+   "rectangular",
+   "modern design",
+   "luxury"
+  ]
+ },
+ "rock_face": {
+  "type": "texture",
+  "name": "Rock Face",
+  "tags": [
+   "terrain",
+   "landscape",
+   "rock face",
+   "solid rock",
+   "cliff",
+   "solid"
+  ]
+ },
+ "rock_face_03": {
+  "type": "texture",
+  "name": "Rock Face 03",
+  "tags": [
+   "rough",
+   "rock",
+   "cliff",
+   "uneven",
+   "weathered",
+   "wall",
+   "cracked",
+   "stone",
+   "rock face",
+   "rugged",
+   "chipped",
+   "eroded",
+   "cracks",
+   "rocks"
+  ]
+ },
+ "aerial_rocks_01": {
+  "type": "texture",
+  "name": "Aerial Rocks 01",
+  "tags": [
+   "rocks",
+   "moss",
+   "cliff",
+   "rock face",
+   "cave"
+  ]
+ },
+ "aerial_rocks_02": {
+  "type": "texture",
+  "name": "Aerial Rocks 02",
+  "tags": [
+   "rocks",
+   "rough",
+   "moss",
+   "cliff",
+   "rock face",
+   "cave"
+  ]
+ },
+ "aerial_grass_rock": {
+  "type": "texture",
+  "name": "Aerial Grass Rock",
+  "tags": [
+   "moss",
+   "grass",
+   "cliff",
+   "cave",
+   "rock face"
+  ]
+ },
+ "castle_brick_01": {
+  "type": "texture",
+  "name": "Castle Brick 01",
+  "tags": [
+   "rough",
+   "moss",
+   "sewer",
+   "damp",
+   "dark",
+   "wet",
+   "old",
+   "uneven"
+  ]
+ },
+ "castle_brick_02_red": {
+  "type": "texture",
+  "name": "Castle Brick 02 Red",
+  "tags": [
+   "rough",
+   "red",
+   "sewer",
+   "damp",
+   "old",
+   "uneven"
+  ]
+ },
+ "castle_wall_slates": {
+  "type": "texture",
+  "name": "Castle Wall Slates",
+  "tags": [
+   "wall",
+   "rough",
+   "blocks",
+   "stacked",
+   "old",
+   "castle",
+   "medieval"
+  ]
+ },
+ "castle_wall_varriation": {
+  "type": "texture",
+  "name": "Castle Wall Variation",
+  "tags": [
+   "wall",
+   "rough",
+   "blocks",
+   "old",
+   "castle"
+  ]
+ },
+ "sandstone_brick_wall_01": {
+  "type": "texture",
+  "name": "Sandstone Brick Wall 01",
+  "tags": [
+   "red",
+   "rough",
+   "uneven",
+   "industrial",
+   "baked",
+   "urban",
+   "weathered"
+  ]
+ },
+ "seaworn_sandstone_brick": {
+  "type": "texture",
+  "name": "Seaworn Sandstone Brick",
+  "tags": [
+   "rough",
+   "worn",
+   "precast",
+   "concrete",
+   "blocks",
+   "brick",
+   "bricks",
+   "sandstone",
+   "rustic",
+   "weathered"
+  ]
+ },
+ "cobblestone_01": {
+  "type": "texture",
+  "name": "Cobblestone 01",
+  "tags": [
+   "cobblestone",
+   "old",
+   "garden",
+   "moss"
+  ]
+ },
+ "cobblestone_02": {
+  "type": "texture",
+  "name": "Cobblestone 02",
+  "tags": [
+   "cobblestone",
+   "path",
+   "footpath",
+   "stones",
+   "pebbles",
+   "dirty",
+   "walkway",
+   "garden walkway",
+   "outdoors",
+   "dry"
+  ]
+ },
+ "forest_ground_04": {
+  "type": "texture",
+  "name": "Forest Ground 04",
+  "tags": [
+   "rough",
+   "uneven",
+   "stones",
+   "ground",
+   "forest",
+   "dry",
+   "brown",
+   "gravel",
+   "rock",
+   "debris",
+   "nature",
+   "dirt"
+  ]
+ },
+ "forest_ground_05": {
+  "type": "texture",
+  "name": "Forest Ground 05",
+  "tags": [
+   "rough",
+   "uneven",
+   "dirt",
+   "soil",
+   "compact soil",
+   "scattered rocks",
+   "scattered leaves",
+   "forest debris",
+   "organic matter",
+   "leaf litter",
+   "forest floor",
+   "earthy",
+   "dry soil",
+   "natural path",
+   "hikers trail"
+  ]
+ },
+ "coast_sand_01": {
+  "type": "texture",
+  "name": "Coast Sand 01",
+  "tags": [
+   "beach",
+   "costal",
+   "ocean",
+   "seaside",
+   "sand",
+   "brown",
+   "rough",
+   "gravel",
+   "damp",
+   "dirt",
+   "stones"
+  ]
+ },
+ "coast_sand_02": {
+  "type": "texture",
+  "name": "Coast Sand 02",
+  "tags": [
+   "beach",
+   "sand",
+   "seaside",
+   "rough",
+   "coastal",
+   "ocean",
+   "uneven",
+   "stones",
+   "brown",
+   "dirt"
+  ]
+ },
+ "bicolour_gravel": {
+  "type": "texture",
+  "name": "Bicolour Gravel",
+  "tags": [
+   "gravel",
+   "gravelly",
+   "driveway gravel",
+   "driveway stones",
+   "driveway",
+   "garden walkway",
+   "stones",
+   "garden path gravel"
+  ]
+ },
+ "brick_gravel": {
+  "type": "texture",
+  "name": "Brick Gravel",
+  "tags": [
+   "rough",
+   "uneven",
+   "brick",
+   "gravel",
+   "broken pieces",
+   "rubble",
+   "fragmented",
+   "crushed",
+   "aggregate",
+   "terracotta"
+  ]
+ },
+ "concrete_wall_001": {
+  "type": "texture",
+  "name": "Concrete Wall 001",
+  "tags": [
+   "cracked",
+   "plaster",
+   "white",
+   "trimsheet",
+   "painted",
+   "chipped",
+   "clean",
+   "damaged"
+  ]
+ },
+ "concrete_wall_003": {
+  "type": "texture",
+  "name": "Concrete Wall 003",
+  "tags": [
+   "worn",
+   "painted",
+   "discolored",
+   "dirty",
+   "yellow",
+   "white",
+   "weathered",
+   "cracked",
+   "scratched",
+   "chipped",
+   "rough"
+  ]
+ },
+ "weathered_brown_planks": {
+  "type": "texture",
+  "name": "Weathered Brown Planks",
+  "tags": [
+   "wood",
+   "planks",
+   "old",
+   "worn",
+   "brown",
+   "maroon",
+   "painted",
+   "chipped",
+   "damaged",
+   "dirty",
+   "aged",
+   "stained",
+   "discolored"
+  ]
+ },
+ "small_empty_room_1": {
+  "type": "hdri"
+ },
+ "abandoned_hall_01": {
+  "type": "hdri"
+ },
+ "kloofendal_48d_partly_cloudy_puresky": {
+  "type": "hdri"
+ },
+ "spruit_sunrise": {
+  "type": "hdri"
+ },
+ "qwantani_dusk_2": {
+  "type": "hdri"
+ },
+ "qwantani_dusk_2_puresky": {
+  "type": "hdri"
+ },
+ "kloppenheim_06_puresky": {
+  "type": "hdri"
+ },
+ "venice_sunset": {
+  "type": "hdri"
+ },
+ "syferfontein_1d_clear_puresky": {
+  "type": "hdri"
+ },
+ "overcast_soil_puresky": {
+  "type": "hdri"
+ },
+ "belfast_sunset_puresky": {
+  "type": "hdri"
+ },
+ "the_sky_is_on_fire": {
+  "type": "hdri"
+ },
+ "rosendal_plains_2": {
+  "type": "hdri"
+ },
+ "goegap_road": {
+  "type": "hdri"
+ },
+ "satara_night": {
+  "type": "hdri"
+ },
+ "moonlit_golf": {
+  "type": "hdri"
+ },
+ "sunflowers_puresky": {
+  "type": "hdri"
+ },
+ "drakensberg_solitary_mountain_puresky": {
+  "type": "hdri"
+ }
+}
