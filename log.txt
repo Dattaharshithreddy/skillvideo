@@ -1,0 +1,29 @@
+/usr/bin/ffmpeg
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+PACK top ['clothes', 'eyebrows', 'eyelashes', 'eyes', 'hair', 'packs', 'proxymeshes', 'skins', 'teeth', 'tongue']
+CLOTHES USED ['male_casualsuit01', 'shoes02']
+DONE
+-rw-r--r-- 1 runner runner 13949864 Dec 17 08:54 /tmp/out/raju.blend
+
+/tmp/za/Resources/Models/FBX:
+total 227124
+Blender 4.2.5 LTS (hash 27be13ad2d5a built 2024-12-17 01:31:17)
+built 4712 [(1, 95), (96, 178), (179, 317), (318, 427), (428, 561), (562, 669), (670, 736), (737, 87
+part 17 frames 4006-4240 res 60 samples 16
+rendered 235 frames in 4107s
+total 3588
+drwxr-xr-x  2 runner runner    4096 Dec 17 10:03 .
+drwxrwxrwt 19 root   root      4096 Dec 17 10:03 ..
+-rw-r--r--  1 runner runner 3662359 Dec 17 10:03 part.mp4
