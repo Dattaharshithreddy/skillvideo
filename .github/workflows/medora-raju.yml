@@ -20,10 +20,10 @@ jobs:
           B=/tmp/blender/blender
           mkdir -p /tmp/packs
           # MPFB extension
-          curl -sSL -o /tmp/mpfb.zip "https://extensions.blender.org/download/sha256:/add-ons/mpfb/" ; ls -la /tmp/mpfb.zip
-          u=$(curl -s https://api.github.com/repos/makehumancommunity/mpfb2/releases/latest | python3 -c "import json,sys;d=json.load(sys.stdin);print(next((a['browser_download_url'] for a in d.get('assets',[]) if a['name'].endswith('.zip')),''))"); echo "MPFB url $u"
-          [ -n "$u" ] && curl -sSL -o /tmp/mpfb.zip "$u"; ls -la /tmp/mpfb.zip; unzip -l /tmp/mpfb.zip | head -5
-          $B -b --command extension install-file -r user_default -e /tmp/mpfb.zip 2>&1 | tail -3
+          git clone -q --depth 1 https://github.com/makehumancommunity/mpfb2 /tmp/mpfb2 && ls /tmp/mpfb2 /tmp/mpfb2/src | head -20
+          cd /tmp/mpfb2/src && zip -q -r /tmp/mpfb.zip mpfb && cd $GITHUB_WORKSPACE; ls -la /tmp/mpfb.zip
+          $B -b --command extension install-file -r user_default -e /tmp/mpfb.zip 2>&1 | tail -5
+          $B -b --python-expr "import addon_utils,bpy;print('ADDONS',[m for m in bpy.context.preferences.addons.keys() if 'mpfb' in m])" 2>&1 | grep ADDONS
           for url in https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip http://download.tuxfamily.org/makehuman/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip; do
             curl -sSL -m 600 -o /tmp/packs/system_assets.zip "$url" && unzip -tq /tmp/packs/system_assets.zip >/dev/null && { echo "assets from $url $(stat -c %s /tmp/packs/system_assets.zip)"; break; }; done
           $B -b --python reels/medora-bp/mk_raju.py 2>&1 | grep -E "MPFB|PACK" | head
