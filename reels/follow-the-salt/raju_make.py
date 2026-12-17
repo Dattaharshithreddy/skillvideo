@@ -30,7 +30,7 @@ avail = sorted(os.listdir(CD)) if CD and os.path.isdir(CD) else []
 print('CLOTHES AVAILABLE', avail)
 want = ['namuhekam_male_polo_shirt', 'toigo_wool_pants', 'shoes02']
 if not any(w in avail for w in want[:2]):
-    pref = [c for c in ('male_casualsuit04', 'male_casualsuit06', 'male_casualsuit02', 'male_casualsuit01', 'male_worksuit01') if c in avail]
+    pref = [c for c in ([os.environ['SUIT']] if os.environ.get('SUIT') else []) + ['male_casualsuit04', 'male_casualsuit06', 'male_casualsuit02', 'male_casualsuit01', 'male_worksuit01'] if c in avail]
     want = pref[:1] + ['shoes02']
 CLOTHES = [('clothes', w + '.mhclo', 'Clothes') for w in want]
 print('CLOTHES USED', want)
