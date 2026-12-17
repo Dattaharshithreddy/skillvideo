@@ -1,0 +1,59 @@
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           0          13           0           1          14
+Documentation
+LICENSE
+README.md
+Resources
+Z-Anatomy PC
+./Z-Anatomy PC/Assets/Prefabs/Lights.fbx
+./Z-Anatomy PC/Assets/Models/1.0 Models/MuscularSystem100.fbx
+./Z-Anatomy PC/Assets/Models/1.0 Models/Regions of human body100.fbx
+./Z-Anatomy PC/Assets/Models/1.0 Models/VisceralSystem100.fbx
+./Z-Anatomy PC/Assets/Models/1.0 Models/LymphoidOrgans100.fbx
+28
+1.6G	.
+1.6G	/tmp/za
+Fra:1 Mem:204.32M (Peak 204.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Left common carotid artery
+Fra:1 Mem:204.32M (Peak 204.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Left subclavian artery
+Fra:1 Mem:206.33M (Peak 206.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Superior vena cava
+Fra:1 Mem:206.35M (Peak 206.35M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Brachiocephalic trunk
+Fra:1 Mem:206.36M (Peak 206.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Aortic arch
+Fra:1 Mem:206.37M (Peak 206.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Ascending aorta
+Fra:1 Mem:206.39M (Peak 206.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Right atrium
+Fra:1 Mem:206.79M (Peak 206.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Right ventricle
+Fra:1 Mem:207.17M (Peak 207.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Left atrium
+Fra:1 Mem:207.27M (Peak 207.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Left coronary artery
+Fra:1 Mem:207.27M (Peak 207.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Left ventricle
+Fra:1 Mem:207.30M (Peak 207.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Circumflex artery of heart
+Fra:1 Mem:207.95M (Peak 207.95M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Bifurcation of pulmonary trunk
+Fra:1 Mem:207.97M (Peak 207.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Pulmonary trunk
+Fra:1 Mem:207.97M (Peak 207.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | heart_Right coronary artery
+Fra:1 Mem:208.94M (Peak 208.94M) | Time:00:00.00 | Mem:0.42M, Peak:0.42M | Scene, ViewLayer | Updating Geometry BVH Circumflex artery of heart 13/15 | Building BVH
+FBX files 9
+F CardioVascular41.fbx 64889388
+F Joints100.fbx 9804796
+F LymphoidOrgans100.fbx 2130876
+F MuscularSystem100.fbx 37343180
+F NervousSystem100.fbx 53887724
+F References100.fbx 316844
+F Regions of human body100.fbx 4433260
+F SkeletalSystem100.fbx 41339660
+F VisceralSystem100.fbx 18401708
+FBX version: 7400
+heart ok <bpy_struct, Object("heart") at 0x7ae54fc7a108>
+RENDER BLENDER_EEVEE_NEXT 32.3 s
+RENDER CYCLES 18.6 s
