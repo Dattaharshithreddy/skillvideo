@@ -1,0 +1,64 @@
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+/tmp/mpfb2:
+CONTRIBUTING.md
+LICENSE.ASSETS.md
+LICENSE.CODE.md
+LICENSE.md
+README.md
+TODO.md
+docs
+fixfiles.bash
+pyrightconfig.json
+remlog
+requirements-dev.txt
+script_samples
+src
+test
+
+/tmp/mpfb2/src:
+README.md
+build_utilities
+loose_scripts
+-rw-r--r-- 1 runner runner 44977134 Dec 17 06:59 /tmp/mpfb.zip
+[INFO ] mpfb.init ..............................: Build info FROM_SOURCE
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+Info: Preferences saved
+Blender 4.2.5 LTS (hash 27be13ad2d5a built 2024-12-17 01:31:17)
+ADDONS ['bl_ext.user_default.mpfb']
+assets from https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip 280737770
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+PACK top ['clothes', 'eyebrows', 'eyelashes', 'eyes', 'hair', 'packs', 'proxymeshes', 'skins', 'teeth', 'tongue']
+CLOTHES USED ['male_casualsuit01', 'shoes02']
+DONE
+CLOTHES USED ['male_casualsuit02', 'shoes02']
+DONE
+CLOTHES USED ['male_casualsuit03', 'shoes02']
+DONE
+CLOTHES USED ['male_casualsuit05', 'shoes02']
+DONE
+CLOTHES USED ['male_casualsuit06', 'shoes02']
+DONE
+CLOTHES USED ['male_worksuit01', 'shoes02']
+DONE
+total 32
+drwxr-xr-x  8 runner runner 4096 Dec 17 07:02 .
+drwxrwxrwt 15 root   root   4096 Dec 17 07:02 ..
+drwxr-xr-x  2 runner runner 4096 Dec 17 07:00 male_casualsuit01
+drwxr-xr-x  2 runner runner 4096 Dec 17 07:01 male_casualsuit02
+drwxr-xr-x  2 runner runner 4096 Dec 17 07:01 male_casualsuit03
+drwxr-xr-x  2 runner runner 4096 Dec 17 07:02 male_casualsuit05
+drwxr-xr-x  2 runner runner 4096 Dec 17 07:02 male_casualsuit06
+drwxr-xr-x  2 runner runner 4096 Dec 17 07:02 male_worksuit01
