@@ -20,6 +20,7 @@ jobs:
         run: |
           set +e
           exec > >(tee /tmp/log.txt) 2>&1
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; which ffmpeg
           bash reels/medora-bp/setup.sh
           cd reels/medora-bp
           RAJU_BLEND=/tmp/out/raju.blend ZA_FBX=/tmp/za/Resources/Models/FBX/ FPS=24 /tmp/blender/blender -b --python build_bp.py -- /tmp/bp.blend > /tmp/build.log 2>&1
@@ -33,6 +34,7 @@ jobs:
           /tmp/blender/blender -b /tmp/bp.blend --python-expr "import bpy;s=bpy.context.scene;s.cycles.samples=$SAMP;s.render.resolution_percentage=$RES;s.cycles.device='CPU';s.render.use_persistent_data=True" -o "/tmp/seq/f_#####" -F JPEG -s $A -e $B -a > /tmp/r.log 2>&1
           echo "rendered $(ls /tmp/seq | wc -l) frames in $(( $(date +%s) - t ))s"; grep -E "Error|rror" /tmp/r.log | head -3
           mkdir -p /tmp/pub
-          ffmpeg -v error -y -framerate 24 -start_number $A -i /tmp/seq/f_%05d.jpg -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p /tmp/pub/part.mp4
+          ffmpeg -v error -y -framerate 24 -start_number $A -i /tmp/seq/f_%05d.jpg -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p /tmp/pub/part.mp4 || tar cf /tmp/pub/frames.tar -C /tmp/seq .
+          ls -la /tmp/pub
           echo "$A $B" > /tmp/pub/range.txt; cp /tmp/log.txt /tmp/pub/log.txt
           cd /tmp/pub && git init -q && git checkout -q -b medora-r${{ matrix.part }} && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "part ${{ matrix.part }}" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" medora-r${{ matrix.part }}
