@@ -28,7 +28,7 @@ jobs:
             curl -sSL -m 600 -o /tmp/packs/system_assets.zip "$url" && unzip -tq /tmp/packs/system_assets.zip >/dev/null && { echo "assets from $url $(stat -c %s /tmp/packs/system_assets.zip)"; break; }; done
           $B -b --python reels/medora-bp/mk_raju.py 2>&1 | grep -E "MPFB|PACK" | head
           mkdir -p /tmp/out
-          CPU=1 RAJU_OUT=/tmp/out/raju.blend SHOTS=/tmp/out $B -b --python reels/follow-the-salt/raju_make.py 2>&1 | grep -E "ASSET|FAIL|POSE|DONE|Error|rror" | head -40
+          CPU=1 RAJU_OUT=/tmp/out/raju.blend SHOTS=/tmp/out $B -b --python reels/follow-the-salt/raju_make.py 2>&1 | grep -E "ASSET|CLOTHES|FAIL|POSE|DONE|Error|rror" | head -40
           ls -la /tmp/out
           cp /tmp/log.txt /tmp/out/log.txt
           cd /tmp/out && git init -q && git checkout -q -b medora-raju && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm raju && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" medora-raju

@@ -1,0 +1,335 @@
+{
+"sr": 24000,
+"total": 196.322,
+"lines": [
+{
+"i": 0,
+"para": 0,
+"start": 0.4,
+"end": 3.56,
+"text": "Every second, our heart pumps blood throughout our body."
+},
+{
+"i": 1,
+"para": 0,
+"start": 3.94,
+"end": 7.055,
+"text": "Blood carries oxygen and nutrients to all our organs."
+},
+{
+"i": 2,
+"para": 0,
+"start": 7.435,
+"end": 12.847,
+"text": "But what happens when the pressure of blood inside our arteries becomes too high?"
+},
+{
+"i": 3,
+"para": 0,
+"start": 13.227,
+"end": 17.392,
+"text": "This condition is called Hypertension, commonly known as high blood pressure."
+},
+{
+"i": 4,
+"para": 0,
+"start": 17.771,
+"end": 22.479,
+"text": "It is also called the Silent Killer because many people do not experience any symptoms."
+},
+{
+"i": 5,
+"para": 1,
+"start": 23.379,
+"end": 27.5,
+"text": "Blood pressure is the force of blood pushing against the walls of our arteries."
+},
+{
+"i": 6,
+"para": 1,
+"start": 27.88,
+"end": 30.274,
+"text": "It is measured using two numbers."
+},
+{
+"i": 7,
+"para": 1,
+"start": 30.654,
+"end": 36.158,
+"text": "The first number is called systolic blood pressure. It measures the pressure when the heart contracts."
+},
+{
+"i": 8,
+"para": 1,
+"start": 36.538,
+"end": 42.717,
+"text": "The second number is called diastolic blood pressure. It measures the pressure when the heart relaxes."
+},
+{
+"i": 9,
+"para": 1,
+"start": 43.097,
+"end": 51.357,
+"text": "A blood pressure reading of 140 over 90 millimetres of mercury or higher on repeated measurements indicates hypertension in adults."
+},
+{
+"i": 10,
+"para": 2,
+"start": 52.257,
+"end": 55.633,
+"text": "Several factors can increase the risk of hypertension."
+},
+{
+"i": 11,
+"para": 2,
+"start": 56.013,
+"end": 64.542,
+"text": "These include eating too much salt, lack of physical activity, unhealthy food habits, tobacco use, excessive alcohol consumption and long-term stress."
+},
+{
+"i": 12,
+"para": 2,
+"start": 64.922,
+"end": 69.724,
+"text": "Age, family history, diabetes and kidney disease can also increase the risk."
+},
+{
+"i": 13,
+"para": 2,
+"start": 70.104,
+"end": 73.157,
+"text": "Sometimes, hypertension develops without any clear cause."
+},
+{
+"i": 14,
+"para": 3,
+"start": 74.057,
+"end": 78.76,
+"text": "One important thing about hypertension is that most people do not experience any symptoms."
+},
+{
+"i": 15,
+"para": 3,
+"start": 79.14,
+"end": 83.401,
+"text": "A person may feel completely normal even when their blood pressure is high."
+},
+{
+"i": 16,
+"para": 3,
+"start": 83.781,
+"end": 90.404,
+"text": "Some people with very high blood pressure may experience headaches, dizziness, blurred vision or chest discomfort."
+},
+{
+"i": 17,
+"para": 3,
+"start": 90.784,
+"end": 94.111,
+"text": "Therefore, regular blood pressure checking is very important."
+},
+{
+"i": 18,
+"para": 3,
+"start": 94.491,
+"end": 96.537,
+"text": "Do not wait for symptoms to appear."
+},
+{
+"i": 19,
+"para": 4,
+"start": 97.437,
+"end": 102.271,
+"text": "If high blood pressure remains uncontrolled for a long time, it can damage important organs."
+},
+{
+"i": 20,
+"para": 4,
+"start": 102.651,
+"end": 107.731,
+"text": "It makes the heart work harder and increases the risk of heart attack and heart failure."
+},
+{
+"i": 21,
+"para": 4,
+"start": 108.111,
+"end": 111.83,
+"text": "It can damage blood vessels in the brain and cause a stroke."
+},
+{
+"i": 22,
+"para": 4,
+"start": 112.21,
+"end": 115.362,
+"text": "It can also damage the kidneys and affect vision."
+},
+{
+"i": 23,
+"para": 4,
+"start": 115.742,
+"end": 119.702,
+"text": "This is why early detection and proper treatment are essential."
+},
+{
+"i": 24,
+"para": 5,
+"start": 120.602,
+"end": 123.849,
+"text": "The good news is that hypertension can often be controlled."
+},
+{
+"i": 25,
+"para": 5,
+"start": 124.229,
+"end": 125.925,
+"text": "Follow a healthy lifestyle."
+},
+{
+"i": 26,
+"para": 5,
+"start": 126.305,
+"end": 128.15,
+"text": "Eat more fruits and vegetables."
+},
+{
+"i": 27,
+"para": 5,
+"start": 128.53,
+"end": 130.39,
+"text": "Reduce salt and processed foods."
+},
+{
+"i": 28,
+"para": 5,
+"start": 130.77,
+"end": 133.409,
+"text": "Do regular physical activity, such as walking."
+},
+{
+"i": 29,
+"para": 5,
+"start": 133.789,
+"end": 136.657,
+"text": "Maintain a healthy body weight and manage stress."
+},
+{
+"i": 30,
+"para": 5,
+"start": 137.037,
+"end": 139.115,
+"text": "Avoid tobacco and limit alcohol."
+},
+{
+"i": 31,
+"para": 5,
+"start": 139.495,
+"end": 141.698,
+"text": "Check your blood pressure regularly."
+},
+{
+"i": 32,
+"para": 5,
+"start": 142.078,
+"end": 145.221,
+"text": "Small healthy changes can make a big difference to your health."
+},
+{
+"i": 33,
+"para": 6,
+"start": 146.121,
+"end": 149.54,
+"text": "Sometimes, lifestyle changes alone may not be enough."
+},
+{
+"i": 34,
+"para": 6,
+"start": 149.92,
+"end": 157.205,
+"text": "Doctors may prescribe medicines such as amlodipine, telmisartan, enalapril or diuretics, depending on the patient's condition."
+},
+{
+"i": 35,
+"para": 6,
+"start": 157.585,
+"end": 161.31,
+"text": "These medicines help lower blood pressure through different mechanisms."
+},
+{
+"i": 36,
+"para": 6,
+"start": 161.69,
+"end": 164.01,
+"text": "Take medicines exactly as prescribed."
+},
+{
+"i": 37,
+"para": 6,
+"start": 164.39,
+"end": 168.224,
+"text": "Never stop treatment or change the dose without consulting your doctor."
+},
+{
+"i": 38,
+"para": 6,
+"start": 168.604,
+"end": 171.634,
+"text": "Regular follow-up helps keep blood pressure under control."
+},
+{
+"i": 39,
+"para": 7,
+"start": 172.534,
+"end": 178.397,
+"text": "Remember, hypertension may not give you warning signs, but regular checking can help detect it early."
+},
+{
+"i": 40,
+"para": 7,
+"start": 178.777,
+"end": 179.87,
+"text": "Know your numbers."
+},
+{
+"i": 41,
+"para": 7,
+"start": 180.25,
+"end": 181.946,
+"text": "Follow a healthy lifestyle."
+},
+{
+"i": 42,
+"para": 7,
+"start": 182.326,
+"end": 184.205,
+"text": "Take your medicines as prescribed."
+},
+{
+"i": 43,
+"para": 7,
+"start": 184.585,
+"end": 188.207,
+"text": "Protect your heart, protect your brain and protect your kidneys."
+},
+{
+"i": 44,
+"para": 7,
+"start": 188.587,
+"end": 191.56,
+"text": "Control your blood pressure and live a healthier life."
+},
+{
+"i": 45,
+"para": 7,
+"start": 191.94,
+"end": 193.032,
+"text": "Thank you for watching."
+},
+{
+"i": 46,
+"para": 7,
+"start": 193.412,
+"end": 195.122,
+"text": "Stay healthy and stay aware!"
+}
+]
+}

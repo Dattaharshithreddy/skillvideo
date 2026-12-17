@@ -25,9 +25,18 @@ for side in ('l', 'r'):
         try: TargetService.load_target(human, p_, weight=w_); print('TGT', t_)
         except Exception as e: print('TGTFAIL', t_, e)
 rig = HumanService.add_builtin_rig(human, 'default'); rig.name = 'raju_rig'
+CD = os.path.join(os.path.dirname(skin), '..', '..', 'clothes') if skin else ''
+avail = sorted(os.listdir(CD)) if CD and os.path.isdir(CD) else []
+print('CLOTHES AVAILABLE', avail)
+want = ['namuhekam_male_polo_shirt', 'toigo_wool_pants', 'shoes02']
+if not any(w in avail for w in want[:2]):
+    pref = [c for c in ('male_casualsuit04', 'male_casualsuit06', 'male_casualsuit02', 'male_casualsuit01', 'male_worksuit01') if c in avail]
+    want = pref[:1] + ['shoes02']
+CLOTHES = [('clothes', w + '.mhclo', 'Clothes') for w in want]
+print('CLOTHES USED', want)
 for sub, fn, typ in [('eyes', 'high-poly.mhclo', 'Eyes'), ('eyebrows', 'eyebrow006.mhclo', 'Eyebrows'), ('eyelashes', 'eyelashes02.mhclo', 'Eyelashes'),
                      ('teeth', 'teeth_base.mhclo', 'Teeth'), ('hair', 'short02.mhclo', 'Hair'),
-                     ('clothes', 'namuhekam_male_polo_shirt.mhclo', 'Clothes'), ('clothes', 'toigo_wool_pants.mhclo', 'Clothes'), ('clothes', 'shoes02.mhclo', 'Clothes')]:
+                     ] + CLOTHES:
     p = find(fn, sub)
     if p:
         try: HumanService.add_mhclo_asset(p, human, asset_type=typ)
