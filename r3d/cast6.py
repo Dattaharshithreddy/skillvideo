@@ -68,11 +68,18 @@ def hair(bm, name, pred, mat, count, length, children=40, normal=0.05, back=0.0,
     bpy.context.view_layer.objects.active = bm
     mod = bm.modifiers.new(name, 'PARTICLE_SYSTEM'); ps = mod.particle_system; st = ps.settings
     st.type = 'HAIR'; st.count = count; st.hair_length = length; st.use_advanced_hair = True; st.emit_from = 'FACE'
-    st.normal_factor = normal; st.object_align_factor = (0.0, back, down); st.use_render_emitter = True
+    st.normal_factor = normal; st.object_align_factor = (0.0, back, down)
     st.child_type = 'INTERPOLATED'; st.child_nbr = 6; st.rendered_child_count = children; st.clump_factor = clump; st.roughness_1 = rough; st.roughness_endpoint = rough * 0.5
     st.root_radius = root; st.tip_radius = tip; st.radius_scale = 0.004; st.display_step = 4; st.render_step = 5
     if kink: st.kink = 'WAVE'; st.kink_amplitude = kink; st.kink_frequency = 3
     ps.vertex_group_density = name
+    bpy.context.view_layer.update()
+    try:   # measure a real strand in world space and correct for the human's object scale
+        dg = bpy.context.evaluated_depsgraph_get(); ev = bm.evaluated_get(dg); pe = ev.particle_systems[mod.particle_system.name]; pt = pe.particles[0]
+        L = (bm.matrix_world.to_3x3() @ (pt.hair_keys[-1].co - pt.hair_keys[0].co)).length
+        if L > 1e-6: st.hair_length *= length / L
+        print('HAIRLEN', name, round(L, 4), '->', round(st.hair_length, 4), 'scale', tuple(round(x, 3) for x in bm.matrix_world.to_scale()))
+    except Exception as e: print('HAIRLEN_FAIL', name, e)
     bm.data.materials.append(mat); st.material = len(bm.data.materials)
     # keep the particle modifier before the armature so the hair follows the pose
     try:
@@ -135,7 +142,7 @@ def woman():
     bpy.ops.mesh.primitive_uv_sphere_add(radius=0.045, location=(h.x, h.y + 0.09, h.z - 0.13)); bun = bpy.context.object; bun.scale = (1.3, 0.8, 0.9)
     bun.data.materials.append(solid('bun_core', (0.02, 0.015, 0.012), 0.6)); attach([bun], rig, 'head')
     mod = bun.modifiers.new('bunhair', 'PARTICLE_SYSTEM'); st = mod.particle_system.settings; st.type = 'HAIR'; st.count = 2500; st.hair_length = 0.04; st.use_advanced_hair = True
-    st.normal_factor = 0.3; st.child_type = 'INTERPOLATED'; st.rendered_child_count = 30; st.clump_factor = 0.6; st.kink = 'CURL'; st.kink_amplitude = 0.01; st.radius_scale = 0.004
+    st.normal_factor = 0.3; bun.show_instancer_for_render = True; st.child_type = 'INTERPOLATED'; st.rendered_child_count = 30; st.clump_factor = 0.6; st.kink = 'CURL'; st.kink_amplitude = 0.01; st.radius_scale = 0.004
     bun.data.materials.append(BLACK); st.material = 2
 def oldman():
     bm, rig, P = person(X['oldman'], 0, 0, True, [('ind_dhoti', OD), ('ind_uttariyam', OU), ('ind_janeu', JN)], age=1.0, weight=0.35, muscle=0.25, hair=False, skin=(OLD_SKIN[0] if OLD_SKIN else None))
