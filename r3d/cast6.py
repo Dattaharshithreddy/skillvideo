@@ -69,7 +69,7 @@ def hair(bm, name, pred, mat, count, length, children=40, normal=0.05, back=0.0,
     mod = bm.modifiers.new(name, 'PARTICLE_SYSTEM'); ps = mod.particle_system; st = ps.settings
     st.type = 'HAIR'; st.count = count; st.hair_length = length; st.use_advanced_hair = True; st.emit_from = 'FACE'
     st.normal_factor = normal; st.object_align_factor = (0.0, back, down)
-    st.child_type = 'INTERPOLATED'; st.child_nbr = 6; st.rendered_child_count = children; st.clump_factor = clump; st.roughness_1 = rough; st.roughness_endpoint = rough * 0.5
+    st.child_type = 'INTERPOLATED'; st.child_percent = 6; st.rendered_child_count = children; st.clump_factor = clump; st.roughness_1 = rough; st.roughness_endpoint = rough * 0.5
     st.root_radius = root; st.tip_radius = tip; st.radius_scale = 0.004; st.display_step = 4; st.render_step = 5
     if kink: st.kink = 'WAVE'; st.kink_amplitude = kink; st.kink_frequency = 3
     ps.vertex_group_density = name
